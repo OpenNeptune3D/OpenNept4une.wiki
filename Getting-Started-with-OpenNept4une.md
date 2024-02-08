@@ -26,7 +26,7 @@
 ## Flashing OpenNept4une
 
 ### Download and Preparation
-- Download the latest <a href="https://github.com/OpenNeptune3D/OpenNept4une/releases/" target="_blank"><strong>OpenNept4une Image</strong></a> suitable for your printer model.
+- Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/OpenNept4une/releases/) suitable for your printer model.
 - Use [**balenaEtcher**](https://etcher.balena.io/) to flash the image onto the eMMC.
 
 ### Installation
