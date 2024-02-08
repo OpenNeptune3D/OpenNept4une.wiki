@@ -7,9 +7,10 @@
 ### Table of Contents
 - [Getting Started with OpenNept4une](#getting-started-with-opennept4une)
 - [Flashing OpenNept4une](#flashing-opennept4une)
+- [Initial Configurations & Updates](#initial-configurations--updates)
 - [Post-Installation Setup](#post-installation-setup)
-- [Advanced Configuration](#advanced-configuration)
-
+- [Importing OrcaSlicer Profiles](#importing-orcaslicer-profiles)
+- [Printer Calibration](#printer-calibration)
 ---
 
 ## Getting Started with OpenNept4une
@@ -33,6 +34,8 @@
 - If the printer has an externally accessible microSD slot, reattach the printer's access panel.
 - Power on the printer and connect via SSH using: `ssh mks@YOUR-PRINTERS-IP`. Password: `makerbase`.
 
+---
+
 ## Initial Configurations & Updates
 - Execute the **Kiauh script** with:  
   `~/kiauh/kiauh.sh`
@@ -48,6 +51,8 @@
   `opennept4une`  
 - Select `Option (4)` to update `ALL` MCUs. (Skip the Pico update when prompted)  
 - Follow the instructions within the script to complete  
+
+---
 
 ## Post-Installation Setup
 
@@ -65,6 +70,8 @@
 
 ## Importing OrcaSlicer Profiles
 - Detailed steps for importing OrcaSlicer profiles will be provided here.
+
+---
 
 ## Printer Calibration
 A comprehensive guide for printer calibration using Klipper and OrcaSlicer will be included here.
