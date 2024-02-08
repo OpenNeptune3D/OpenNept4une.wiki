@@ -1,8 +1,12 @@
-<p align="left">
+<p align="center">
   <img src="https://raw.githubusercontent.com/OpenNeptune3D/OpenNept4une/main/pictures/OpenNept4une.png" width="300" alt="OpenNept4une Logo">
+  <h1 align="center">Welcome to the OpenNept4une Wiki!</h1>
 </p>
 
-## Welcome to the OpenNept4une Wiki!
+
+
+
+# Getting Started with OpenNept4une
 
 ### Table of Contents
 - [Prerequisites](#prerequisites)
