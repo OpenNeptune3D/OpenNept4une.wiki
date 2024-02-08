@@ -5,7 +5,7 @@
 ## Welcome to the OpenNept4une Wiki!
 
 ### Table of Contents
-- [Getting Started with OpenNept4une](#getting-started-with-opennept4une)
+- [Prerequisites](#prerequisites)
 - [Flashing OpenNept4une](#flashing-opennept4une)
 - [Initial Configurations & Updates](#initial-configurations--updates)
 - [Post-Installation Setup](#post-installation-setup)
@@ -14,9 +14,8 @@
 - [Saving Changes & Rebooting](#saving-changes--rebooting)
 ---
 
-## Getting Started with OpenNept4une
+## Prerequisites
 
-### Prerequisites
 - For **N4 or N4Pro** users, determine your [Stepper & PCB Version](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Stepper-Motor-Versions-(N4--&-N4-Pro)) first.  
 - Acquire an **eMMC to USB Adapter**: [MKS USB3 Adapter - AliExpress](https://www.aliexpress.com/item/1005005614719377.html) or [microSD eMMC Adapter - AliExpress](https://www.aliexpress.com/item/1005005549477887.html).
 - Connect the printer via **Ethernet** and note the IP address.
