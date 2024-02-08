@@ -11,6 +11,7 @@
 - [Post-Installation Setup](#post-installation-setup)
 - [Importing OrcaSlicer Profiles](#importing-orcaslicer-profiles)
 - [Klipper & OrcaSlicer Printer Calibration](#klipper--orcaslicer-printer-calibration)
+- [Saving Changes & Rebooting](#saving-changes--rebooting)
 ---
 
 ## Getting Started with OpenNept4une
@@ -129,7 +130,9 @@ Input shaping is a technique used to mitigate printer vibrations and resonance, 
 - The system is pre-configured for SPI ADXL345 & Mellow Fly-ADXL345 accelerometers.  
 - For a detailed walkthrough, consult the [Klipper documentation on Resonance Compensation](https://www.klipper3d.org/Resonance_Compensation.html).  
 
-### Saving Changes and Rebooting
+---
+
+## Saving Changes & Rebooting
 After adjusting configurations or completing calibration procedures:
 
 1. Save your changes within the Fluidd interface to ensure they are not lost.
