@@ -33,23 +33,28 @@
 - If the printer has an externally accessible microSD slot, reattach the printer's access panel.
 - Power on the printer and connect via SSH using: `ssh mks@YOUR-PRINTERS-IP`. Password: `makerbase`.
 
-### Script Execution
+## Initial Configurations & Updates
 - Execute the **Kiauh script** with:  
-  `~/kiauh/kiauh.sh`  
+  `~/kiauh/kiauh.sh`
+- Select menu `Option 2`, update all programs, then exit kiauh.
 - Update and run the **OpenNept4une script**:  
   `cd ~/OpenNept4une/ && git fetch --all && git reset --hard origin/main && git clean -fd`  
-  Followed by:  
+  Followed by  
   `~/OpenNept4une/OpenNept4une.sh`  
-
----
+  Select `Option (1)` to install the latest printer configurations and accept updates to other configurations as prompted  
+ 
+### Update **Klipper MCUs**:  
+- After a reboot run  
+  `opennept4une`  
+- Select `Option (4)` to update `ALL` MCUs. (Skip the Pico update when prompted)  
+- Follow the instructions within the script to complete  
 
 ## Post-Installation Setup
 
-### Firmware Update
-- Update the firmware via the OpenNept4une menu, selecting the appropriate options for the **MCU and RPi firmware**.
-
-### Optional Configurations
-- Install the touch-screen service and configure WiFi settings as needed within the OpenNept4une menu.
+### Configure WiFi & Install the display (Touchscreen) 
+- To configure WiFi / to install the touch-screen service, re-run;  
+  `opennept4une`  
+- Select `Option (2)` in the OpenNept4une menu for WiFi and `Option (5)` for touchscreen install  
 
 ### Timezone Configuration
 - Set the correct timezone through **Armbian configuration**:  
@@ -58,12 +63,10 @@
 
 ---
 
-## Advanced Configuration
-
-### Importing OrcaSlicer Profiles
+## Importing OrcaSlicer Profiles
 - Detailed steps for importing OrcaSlicer profiles will be provided here.
 
-### Printer Calibration
-- Comprehensive guide for printer calibration using Klipper and OrcaSlicer will be included here.
+## Printer Calibration
+A comprehensive guide for printer calibration using Klipper and OrcaSlicer will be included here.
 
 ---
