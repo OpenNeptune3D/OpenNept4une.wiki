@@ -29,11 +29,11 @@
 
 ## Flashing OpenNept4une
 
-### Download and Preparation
+### Download and Preparation:
 - Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/OpenNept4une/releases/) suitable for your printer model.
 - Use [**balenaEtcher**](https://etcher.balena.io/) to flash the image onto the eMMC.
 
-### Installation
+### Installation:
 - Reinsert the eMMC into the mainboard.
 - If the printer has an externally accessible microSD slot, reattach the printer's access panel.
 - Power on the printer and connect via SSH using: `ssh mks@YOUR-PRINTERS-IP`. Password: `makerbase`.
@@ -60,12 +60,12 @@
 
 ## Post-Installation Setup
 
-### Configure WiFi & Install the display (Touchscreen) 
+### Configure WiFi & Install the display (Touchscreen): 
 - To configure WiFi / to install the touch-screen service, re-run;  
   `opennept4une`  
 - Select `Option (2)` in the OpenNept4une menu for WiFi and `Option (5)` for touchscreen install  
 
-### Timezone Configuration
+### Timezone Configuration:
 - Set the correct timezone through **Armbian configuration**:  
   `sudo armbian-config`  
   Then navigate to `Personal` > `Timezone`.
@@ -85,7 +85,7 @@
 
 ## Klipper & OrcaSlicer Printer Calibration
 
-### Levelling Tuning Macros
+### Levelling Tuning Macros:
 Below are pre-configured macros in Fluidd for bed tuning and levelling. Begin these procedures after the bed has been heated.  
 (It's recommended to perform the Probe Z Offset while the printer is cold)  
 
@@ -101,7 +101,7 @@ Below are pre-configured macros in Fluidd for bed tuning and levelling. Begin th
   Although not required due to the use of dynamic meshes before printing, this macro is useful for assessing the overall bed level.  
   Remember to "Save Config & Restart" afterwards.  
 
-### PID Tuning Macros
+### PID Tuning Macros:
 
 PID tuning is essential for maintaining stable temperatures for your extruder and bed, ensuring optimal print quality and consistency.  
 Use the following macros to conduct PID tuning for different components of your printer (only need to run each once):  
@@ -114,7 +114,7 @@ Use the following macros to conduct PID tuning for different components of your 
 
 Save your changes within the Fluidd interface to ensure they are not lost.  
 
-### Flow Rate Adjustment
+### Flow Rate Adjustment:
 
 Optimizing the flow rate is crucial for achieving accurate filament extrusion volumes, directly impacting print strength and dimensional accuracy.  
 Follow the [OrcaSlicer Fine Tuning guidelines](https://github.com/SoftFever/OrcaSlicer/wiki/Calibration#Flow-rate) to adjust the flow rate.
@@ -122,13 +122,13 @@ Follow the [OrcaSlicer Fine Tuning guidelines](https://github.com/SoftFever/Orca
 - Explore the other tuning methods within this link although `pressure advance tuning` is best done via the method below.  
 - Consider temporarily disabling firmware retraction when performing retraction tuning, as it can influence the outcomes of your tuning efforts.
 
-### Pressure Advance
+### Pressure Advance:
 
 Pressure advance is a feature that compensates for filament compression and decompression dynamics, improving print corners and overall quality.  
 
 - Refer to the [Klipper documentation on Pressure Advance](https://www.klipper3d.org/Pressure_Advance.html) for a comprehensive tuning guide.    
 
-### Input Shaping
+### Input Shaping:
 Input shaping is a technique used to mitigate printer vibrations and resonance, resulting in smoother surfaces and faster print speeds.
 
 - The system is pre-configured for SPI ADXL345 & Mellow Fly-ADXL345 accelerometers.  
