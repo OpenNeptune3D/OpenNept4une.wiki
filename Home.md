@@ -62,10 +62,11 @@
 
 ## Post-Installation Setup
 
-### Configure WiFi & Install the display (Touchscreen): 
+### Configure WiFi & Install the display (Touch-screen): 
 - To configure WiFi / to install the touch-screen service, re-run;  
   `opennept4une`  
-- Select `Option (2)` in the OpenNept4une menu for WiFi and `Option (5)` for touchscreen install  
+- Select `Option (2)` in the OpenNept4une menu for WiFi and `Option (5)` for touch-screen install
+- Enusre your touch-screen is on the latest Elegoo firmware, either UI v1.2.11 or UI v1.2.12 [Download Here](https://github.com/OpenNeptune3D/display_connector/raw/dev/dev-resources/ui_1.2.11_231012.tft)
 
 ### Timezone Configuration:
 - Set the correct timezone through **Armbian configuration**:  
