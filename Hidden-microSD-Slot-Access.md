@@ -16,7 +16,7 @@
 
 <img src="https://github.com/OpenNeptune3D/OpenNept4une/assets/89969229/3d1b3eca-8d8a-4a9a-911f-27237100728d" width="500">
 
-- Remove all the silver screws securing the access panel underneath the printer (if not already removed)
+- Remove all the silver screws securing the mainboard access panel underneath the printer (if not already removed)
 
 - Disconnect the panel-mounted cooling fan, either from the mainboard or from the connector on the fan's wire.
 
@@ -25,8 +25,9 @@
 ## Neptune 4 & Neptune 4 Pro (Only)
 
 - Remove all 4 screws that secure the mainboard
-- Please make a note of the connection locations before disconnecting any cables.  
-- Lift the mainboard slightly to reveal the last two screws
+- Remove any cable management screws restricting the movement of the mainboard  
+- Lift the mainboard slightly to reveal the last two screws 
+- Please make a note of the connection locations if you choose to disconnect any cables.
 
 <img src="https://github.com/OpenNeptune3D/OpenNept4une/assets/89969229/e06daf4a-904d-497e-927c-0ab412c90979" width="500">
 
@@ -44,8 +45,9 @@ Future access will be gained by removing only four stainless screws located at t
 <img src="https://github.com/OpenNeptune3D/OpenNept4une/assets/89969229/476b39e2-4d13-4bbd-be2e-3a9f2a4e71f0" width="500">
 
 #### You now have two options: 
-  1. Cut a slot in your front panel using the dimensions provided at the top of this page.  
-  2. Leave the last two screws removed.  
+  1. Cut a slot in your front panel using the dimensions provided at the top of this page. 
+  2. Print this handy [I/O panel](https://www.printables.com/en/model/757575-neptune-4-plus-reveal-inner-things-just-the-lense) **Credit: nocci**
+  3. Leave the last two screws removed.  
 Future access will be gained by removing only four stainless screws located at the front of the printer.
 
 ---
@@ -63,3 +65,9 @@ Future access will be gained by removing only four stainless screws located at t
 - Now, cut a slot in your front panel to facilitate easier access in the future. Refer to the dimensions provided at the top of the page for guidance.
 
 ---
+
+### Credits:  
+  
+**NoviceEngineer**  
+**sdgxdszg**  
+**nocci**  
