@@ -36,7 +36,7 @@
 
 ### Installation:
 - Reinsert the eMMC into the mainboard.
-- If the printer has an externally accessible microSD slot, reattach the printer's access panel.
+- If your printer now features an externally accessible microSD slot, reattach the access panel to the printer.
 - Power on the printer and connect via SSH using: `ssh mks@YOUR-PRINTERS-IP`. Password: `makerbase`.
 
 ---
