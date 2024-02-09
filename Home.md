@@ -91,7 +91,7 @@
 ---
 
 ## Importing OrcaSlicer Profiles
-- Download & install the latest Official Release [OrcaSlicer](https://github.com/SoftFever/OrcaSlicer/releases/)  
+- Download & install the latest Official Release [OrcaSlicer](https://github.com/SoftFever/OrcaSlicer/releases/latest)  
 - Configure your `Printer Model` in Orca with `0.4mm nozzle` and `PLA` default presets  
 - `Check` / Confirm Bambu Network Engine install  
 - Download the latest [OrcaSlicer Profiles](https://github.com/OpenNeptune3D/OpenNept4une/tree/main/orca-profiles)  
