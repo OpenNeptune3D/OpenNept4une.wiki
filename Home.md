@@ -15,6 +15,7 @@
 - [Post-Installation Setup](#post-installation-setup)
 - [Importing OrcaSlicer Profiles](#importing-orcaslicer-profiles)
 - [Klipper & OrcaSlicer Printer Calibration](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Printer-Calibration-%E2%80%90-Klipper-&-OrcaSlicer)
+- [Safely Powering Off your Printer](#safely-powering-off-your-printer)
 ---
 
 ## Prerequisites
@@ -105,7 +106,7 @@
 
 ---
 
-## Safley Powering Off the Printer
+## Safley Powering Off your Printer
 
 1. Save any config changes within the Fluidd interface to ensure they are not lost.
 2. To safely Power-off your printer, use the Fluidd interface:  
