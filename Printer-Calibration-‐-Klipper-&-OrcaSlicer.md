@@ -1,9 +1,18 @@
 
 # Klipper & OrcaSlicer Printer Calibration
 
+### Table of Contents
+- [Level Tuning Macros](#level-tuning-macros)
+- [PID Tuning Macros](#pid-tuning-macros)
+- [Flow Rate Adjustment](#flow-rate-adjustment)
+- [Pressure Advance](#pressure-advance)
+- [Input Shaping](#input-shaping)
+- [Saving Changes & Rebooting](#saving-changes--rebooting)
+
 ---
 
-## Levelling Tuning Macros:
+## Level Tuning Macros:
+
 Below are pre-configured macros in Fluidd for bed tuning and levelling. Begin these procedures after the bed has been heated.  
 (It's recommended to perform the Probe Z Offset while the printer is cold)  
 
@@ -54,6 +63,7 @@ Pressure advance is a feature that compensates for filament compression and deco
 ---
 
 ## Input Shaping:
+
 Input shaping is a technique used to mitigate printer vibrations and resonance, resulting in smoother surfaces and faster print speeds.
 
 - The system is pre-configured for SPI ADXL345 & Mellow Fly-ADXL345 accelerometers.  
@@ -62,6 +72,7 @@ Input shaping is a technique used to mitigate printer vibrations and resonance, 
 ---
 
 ## Saving Changes & Rebooting
+
 After adjusting configurations or completing calibration procedures:
 
 1. Save your changes within the Fluidd interface to ensure they are not lost.
