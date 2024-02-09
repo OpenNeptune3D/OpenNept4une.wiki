@@ -1,6 +1,4 @@
 
-# Klipper & OrcaSlicer Printer Calibration
-
 ### Table of Contents
 - [Level Tuning Macros](#level-tuning-macros)
 - [PID Tuning Macros](#pid-tuning-macros)
