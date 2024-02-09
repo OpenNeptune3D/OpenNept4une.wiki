@@ -81,3 +81,9 @@
 - Click the WiFi symbol to the right of the `Printer` preset dropdown, enter your printer's IP to enable network gcode upload
 
 ---
+
+## Klipper & OrcaSlicer Printer Calibration
+
+[Here](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Printer-Calibration-%E2%80%90-Klipper-&-OrcaSlicer)
+
+---
