@@ -21,7 +21,7 @@
 ## Prerequisites
 
 - For **N4 or N4Pro** users, determine your [Stepper & PCB Version](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Stepper-Motor-Versions-(N4--&-N4-Pro)) first.  
-- Acquire an **eMMC to USB Adapter**: [MKS USB3 Adapter - AliExpress](https://www.aliexpress.com/item/1005005614719377.html) or [microSD eMMC Adapter - AliExpress](https://www.aliexpress.com/item/1005005549477887.html).
+- Acquire an **eMMC to USB Adapter**: [MKS USB3 Adapter - AliExpress](https://www.aliexpress.com/item/1005005614719377.html) or [Adapter with spare eMMC - AliExpress](https://www.aliexpress.com/item/1005005998925775.html).
 - Connect the printer via **Ethernet** and note the IP address.
 - Power off the printer and access the **Mainboard** via the underside panel, then safely remove the **eMMC module**.
 
