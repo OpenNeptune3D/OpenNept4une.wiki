@@ -44,12 +44,18 @@
 
 ## Initial Configurations & Updates
 - Execute the **Kiauh script** with:  
-  `~/kiauh/kiauh.sh`
+  ```
+  ~/kiauh/kiauh.sh
+  ```
 - Select menu `Option 2`, update all programs, then exit kiauh.
-- Update and run the **OpenNept4une script**:  
-  `cd ~/OpenNept4une/ && git fetch --all && git reset --hard origin/main && git clean -fd`  
+- Update and run the **OpenNept4une script**: 
+  ``` 
+  cd ~/OpenNept4une/ && git fetch --all && git reset --hard origin/main && git clean -fd
+  ```  
   Followed by  
-  `~/OpenNept4une/OpenNept4une.sh`  
+  ```
+  ~/OpenNept4une/OpenNept4une.sh
+  ```
   Select `Option (1)` to install the latest printer configurations and accept updates to other configurations as prompted  
  
 ### Update **Klipper MCUs**:  
@@ -67,13 +73,17 @@
 
 ### Configure WiFi & Install the display (Touch-screen): 
 - To configure WiFi / to install the touch-screen service, re-run;  
-  `opennept4une`  
+  ```
+  opennept4une
+  ```
 - Select `Option (2)` in the OpenNept4une menu for WiFi and `Option (5)` for touch-screen install
 - Enusre your touch-screen is on the latest Elegoo firmware, either UI v1.2.11 or UI v1.2.12 [Download Here](https://github.com/OpenNeptune3D/display_connector/raw/dev/dev-resources/ui_1.2.11_231012.tft)
 
 ### Timezone Configuration:
 - Set the correct timezone through **Armbian configuration**:  
-  `sudo armbian-config`  
+  ```
+  sudo armbian-config
+  ``` 
   Then navigate to `Personal` > `Timezone`.
 
 ---
