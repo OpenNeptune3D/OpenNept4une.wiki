@@ -23,6 +23,8 @@
 - Acquire an **eMMC to USB Adapter**: [MKS USB3 Adapter - AliExpress](https://www.aliexpress.com/item/1005005614719377.html) or [Adapter with spare eMMC - AliExpress](https://www.aliexpress.com/item/1005005998925775.html).
 - Connect the printer via **Ethernet** and note the IP address.
 - Power off the printer and access the **Mainboard** via the underside panel, then safely remove the **eMMC module**.
+- If your printer lacks an externally accessible microSD slot (located on the front I/O panel to the left of the USB-C port)  
+  follow these instructions: [Hidden microSD Access](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Hidden-microSD-Slot-Access).
 
 ---
 
