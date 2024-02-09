@@ -45,7 +45,7 @@ Future access will be gained by removing only four stainless screws located at t
 
 <img src="https://github.com/OpenNeptune3D/OpenNept4une/assets/89969229/476b39e2-4d13-4bbd-be2e-3a9f2a4e71f0" width="500">
 
-#### You now have two options: 
+#### You now have three options: 
   1. Cut a slot in your front panel using the dimensions provided at the top of this page. 
   2. Print this handy [I/O panel](https://www.printables.com/en/model/757575-neptune-4-plus-reveal-inner-things-just-the-lense) **Credit: nocci**
   3. Leave the last two screws removed.  
