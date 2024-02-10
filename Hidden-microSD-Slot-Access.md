@@ -1,7 +1,7 @@
 ## microSD Slot Location 
 
 #### Early N4 & N4 Pro models had an externally accessible microSD slot (shown below) 
-- This slot is only used for MCU firmware updates. It cant be used for .gcode file transfer 
+- This slot is used for Klipper MCU firmware updates. It can't be used for .gcode file transfers 
 
 <img src="https://github.com/OpenNeptune3D/OpenNept4une/assets/89969229/3ab17c18-0b95-4150-947f-49e4df7346e0" width="500">
 
