@@ -51,8 +51,9 @@
   ```
 - Select menu `Option 2`, update all programs, then exit kiauh.
 - Update and run the **OpenNept4une script**: 
+  Copy and paste the following command into the terminal
   ``` 
-  cd ~/OpenNept4une/ && git fetch --all && git reset --hard origin/main && git clean -fd
+  cd ~/OpenNept4une/ && git remote set-url origin https://github.com/OpenNeptune3D/OpenNept4une.git && git fetch --all && git reset --hard origin/main && git clean -fd
   ```  
   Followed by  
   ```
