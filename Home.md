@@ -22,12 +22,12 @@
 ## Prerequisites
 
 - Acquire an **eMMC to USB Adapter**: [MKS USB3 Adapter - AliExpress](https://www.aliexpress.com/item/1005005614719377.html) or [Adapter with spare eMMC - AliExpress](https://www.aliexpress.com/item/1005005998925775.html).
-- Connect the printer via **Ethernet** and note the IP address.
+- Connect the printer via **Ethernet**.
 - Power off the printer and access the **Mainboard** by removing all silver screws securing the underside access panel.  
 - Remove the two screws securing the **eMMC module** and safely lift it free.
-- For **N4 or N4Pro** users **ONLY**, determine your [Stepper & PCB Version](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Stepper-Motor-Versions-(N4--&-N4-Pro)).  
+- For **N4 or N4Pro** users **ONLY**, determine your [**Stepper & PCB Version**](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Stepper-Motor-Versions-(N4--&-N4-Pro)).  
 - If your printer lacks an externally accessible microSD slot (normally located on the front I/O panel to the left of the USB-C port)  
-  follow these instructions: [Hidden microSD Access](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Hidden-microSD-Slot-Access).
+  follow these instructions: [**Hidden microSD Access**](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Hidden-microSD-Slot-Access).
 
 ---
 
@@ -40,6 +40,9 @@
 ### Installation:
 - Reinsert the eMMC into the mainboard.
 - If your printer now features an externally accessible microSD slot, reattach the access panel to the printer.
+- Determine the new IP of your printer (two options below):  
+  a. Use your router's web interface > DHCP lease table.  
+  b. Or use [**AngryIP**](https://angryip.org/download/) (`Settings Cog` > `Ports` > Clear `port selection` entries, type `7125`, `Ok`, then `Start`)
 - Power on the printer and connect via SSH using: `ssh mks@YOUR-PRINTERS-IP`. Password: `makerbase`.
 
 ---
@@ -67,7 +70,7 @@
   opennept4une
   ```  
 - Select Menu Option `4) Update MCU & Virtual MCU Firmware` to update MCUs. 
-- Select Option 4 `ALL` (If you don't have a pico USB accelerometer Skip when prompted)  
+- Select Option 4 `ALL` (If you don't have a pico USB accelerometer `Skip` when prompted)  
 - Follow the instructions within the script to complete  
 
 ---
@@ -80,7 +83,7 @@
   opennept4une
   ```
 - Select `Option (2)` in the OpenNept4une menu for WiFi and `Option (5)` for touch-screen install
-- Enusre your touch-screen is on the latest Elegoo firmware, either UI v1.2.11 or UI v1.2.12 [Download Here](https://github.com/OpenNeptune3D/display_connector/raw/dev/dev-resources/ui_1.2.11_231012.tft)
+- Ensure your touch-screen is on the latest Elegoo firmware, either `UI v1.2.11` or `UI v1.2.12` [**Download Here**](https://github.com/OpenNeptune3D/display_connector/raw/dev/dev-resources/ui_1.2.11_231012.tft)
 
 ### Timezone Configuration:
 - Set the correct timezone through **Armbian configuration**:  
@@ -92,25 +95,25 @@
 ---
 
 ## Importing OrcaSlicer Profiles
-- Download & install the latest Official Release [OrcaSlicer](https://github.com/SoftFever/OrcaSlicer/releases/latest)  
+- Download & install the latest Official Release [**OrcaSlicer**](https://github.com/SoftFever/OrcaSlicer/releases/latest)  
 - Configure your `Printer Model` in Orca with `0.4mm nozzle` and `PLA` default presets  
 - `Check` / Confirm Bambu Network Engine install  
-- Download the latest [OrcaSlicer Profiles](https://github.com/OpenNeptune3D/OpenNept4une/tree/main/orca-profiles)  
-- In OrcaSlicer click [File > Import > Import Configs...]  
+- Download the latest [**OrcaSlicer Profiles**](https://github.com/OpenNeptune3D/OpenNept4une/tree/main/orca-profiles)  
+- In OrcaSlicer click [`File` > `Import` > `Import Configs`...]  
 - Within each of the three dropdown menus on the left for `Printer`, `Filament` & `Process` select the `OpenNept4une` User preset  
-- Click the WiFi symbol to the right of the `Printer` preset dropdown, enter your printer's IP to enable network .gcode upload
+- Click the `WiFi symbol` to the right of the `Printer` preset dropdown, and enter your printer's IP to enable network .gcode upload
 
 ---
 
 ## Klipper & OrcaSlicer Printer Calibration
 
-[Here](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Printer-Calibration-%E2%80%90-Klipper-&-OrcaSlicer)
+[**Here**](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Printer-Calibration-%E2%80%90-Klipper-&-OrcaSlicer)
 
 ---
 
 ## Safely Powering Off your Printer
 
-1. Save any config changes within the Fluidd interface to ensure they are not lost.
+1. Save any config changes within the Fluidd interface to avoid losing them.
 2. To safely Power-off your printer, use the Fluidd interface:  
    Navigate to the top-right menu, select `Host`, then `Shutdown`.  
    Wait until the Green LEDs (visible under the printer) turn off  
