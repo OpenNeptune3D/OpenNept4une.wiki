@@ -35,7 +35,7 @@ Use the following macros to conduct PID tuning for different components of your 
 
 - `PID_TUNE_EXTRUDER`: This macro fine-tunes the extruder's temperature control, crucial for consistent filament melting and flow.
 
-- `PID_TUNE_INNER_BED`: Targets the print bed (inner bed on N4Pro), optimizing temperature stability and uniformity across commonly used print areas.
+- `PID_TUNE_BED`: Targets the print bed (inner bed on N4Pro), optimizing temperature stability and uniformity across commonly used print areas.
 
 - `PID_TUNE_OUTER_BED`: Exclusive to N4Pro models, this macro extends PID tuning to the bed's outer regions, enhancing temperature management for larger prints that occupy the full bed.  
 
