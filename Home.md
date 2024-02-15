@@ -22,7 +22,7 @@
 
 ## Prerequisites
 
-- Acquire an **eMMC to USB Adapter**: [MKS USB3 Adapter - AliExpress](https://www.aliexpress.com/item/1005005614719377.html) or [Adapter with spare eMMC - AliExpress](https://www.aliexpress.com/item/1005005998925775.html).
+- Acquire an **eMMC to USB Adapter**: [MKS USB3 Adapter - AliExpress](https://www.aliexpress.com/item/1005005614719377.html) or [Adapter with spare eMMC - AliExpress](https://www.aliexpress.com/item/1005005998925775.html) / [32GB version (without adapter)](https://kingroon.com/products/upgrade-32gb-emmc-module-for-kingroon-kp3s-pro-v2-and-klp1?_pos=2&_sid=4770b8958&_ss=r).
 - Connect the printer via **Ethernet**.
 - Power off the printer and access the **Mainboard** by removing all silver screws securing the underside access panel.  
 - Remove the two screws securing the **eMMC module** and safely lift it free.
