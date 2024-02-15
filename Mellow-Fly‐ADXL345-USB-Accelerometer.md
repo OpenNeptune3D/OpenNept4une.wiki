@@ -1,5 +1,3 @@
-## Mellow Fly-ADXL345 USB-C Accelerometer
-
 If you have purchased an external Mellow Fly-ADXL345 USB-C Accelerometer this guide is for you.
 
 At the top of your `printer.cfg` you will need to uncomment **(remove # before)** this line `[include adxl.cfg]` .  
