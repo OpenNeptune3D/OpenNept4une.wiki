@@ -63,7 +63,11 @@ Future access will be gained by removing only four stainless screws located at t
 
 <img src="https://github.com/OpenNeptune3D/OpenNept4une/assets/89969229/55bc736c-badf-4fa6-9820-8c07ff764834" width="500">
 
-- Now, cut a slot in your front panel to facilitate easier access in the future. Refer to the dimensions provided at the top of the page for guidance.
+#### Now, you have two options;
+
+  1. Print this handy [I/O panel](https://www.thingiverse.com/thing:6485924) **Credit: mdburkey**
+
+  2. Cut a slot in your front panel to facilitate easier access in the future. Refer to the dimensions provided at the top of the page for guidance.
 
 ---
 
@@ -72,3 +76,4 @@ Future access will be gained by removing only four stainless screws located at t
 **NoviceEngineer**  
 **sdgxdszg**  
 **nocci**  
+**mdburkey**
