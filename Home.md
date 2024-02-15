@@ -17,7 +17,7 @@
 - [Klipper & OrcaSlicer Printer Calibration](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Printer-Calibration-%E2%80%90-Klipper-&-OrcaSlicer)
 - [Safely Powering Off your Printer](#safely-powering-off-your-printer)
 - [Recovery - Back to Factory](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Reverting-back-to-Original-Elegoo-Firmware-&-Software)
-- [Mellow Fly‐ADXL345 USB Accelerometer Config](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Mellow-Fly%E2%80%90ADXL345-USB-Accelerometer)
+- [Mellow Fly‐ADXL345 USB-C Accelerometer Config](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Mellow-Fly%E2%80%90ADXL345-USB-Accelerometer)
 ---
 
 ## Prerequisites
