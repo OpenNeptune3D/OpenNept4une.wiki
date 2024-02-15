@@ -12,19 +12,26 @@ ls /dev/serial/by-id/ | grep 'Klipper'
 
 In fluidd paste the new `serial:` value in the `adxl.cfg` file (same folder as your printer.cfg). Click 'Save and Restart'.  
 
+---
+
+**NOTE** If you will typically get an `MCU Protocol error` before updating/flashing the Mellow Fly,    
+To update/flash the Mellow Fly to the latest Klipper Version...  
+  1. Disconnect the Mellow Fly-ADXL345.
+  2. Hold down the small push-button on the Mellow Fly-ADXL345.
+  3. While still pressing this button, reconnect the USB and then release the button. 
+  4. Run the following command;
+```
+opennept4une 
+```
+  5. Then select Menu Option `4) Update MCU & Virtual MCU Firmware`.  
+  6. When prompted select `3) Pico-based USB Accelerometer`
+
+---
+
 In the fluidd console, run the following command to test the device.
 ```
 ACCELEROMETER_QUERY
 ``` 
-
----
-
-**NOTE** If you get an `MCU Protocol error` for `running an older version of the firmware on the MCU`,    
-Then the Mellow Fly needs updating to the latest Klipper Version (See link below).  
-[**Mellow Fly Instructions**](https://mellow.klipper.cn/?spm=a2g0o.detail.1000023.1.35244c56Ho6O5M#/advanced/usb_adxl?id=_3-%e5%9b%ba%e4%bb%b6%e7%83%a7%e5%bd%95)
-
----
-
 Now mount the sensor to your `X axis` and run the following in fluidd console.
 ```
 SHAPER_CALIBRATE AXIS=X
@@ -38,3 +45,4 @@ SHAPER_CALIBRATE AXIS=Y
 
 **NOTE** After performing the input shaping you should comment out **(add # before)** `[include adxl.cfg]` at the top of your `printer.cfg`.   Then un-comment **(remove # before)** the whole `SPI Accelerometer Configuration` section.  
 
+[**Mellow Fly's Instructions**](https://mellow.klipper.cn/?spm=a2g0o.detail.1000023.1.35244c56Ho6O5M#/advanced/usb_adxl?id=_3-%e5%9b%ba%e4%bb%b6%e7%83%a7%e5%bd%95)
