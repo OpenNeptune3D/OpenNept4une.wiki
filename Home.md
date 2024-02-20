@@ -41,7 +41,7 @@
 
 ### Installation:
 - Reinsert the eMMC into the mainboard.
-- If your printer now features an externally accessible microSD slot, reattach the access panel to the printer.
+- If your printer now features an externally accessible microSD slot, reattach the access panel to the printer (Important for cooling).
 - Determine the new IP of your printer (two options below):  
   a. Use your router's web interface > DHCP lease table.  
   b. Or use [**AngryIP**](https://angryip.org/download/) (`Settings Cog` > `Ports` > Clear `port selection` entries, type `7125`, `Ok`, then `Start`)
