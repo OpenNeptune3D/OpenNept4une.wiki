@@ -28,7 +28,7 @@
 - Remove the two screws securing the **eMMC module** and safely lift it free.
 - For **N4 or N4Pro** users **ONLY**, determine your [**Stepper & PCB Version**](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Stepper-Motor-Versions-(N4--&-N4-Pro)).  
 - If your printer lacks an externally accessible microSD slot (located on the front I/O to the left of the USB-C port)    
-  follow these instructions: [**Hidden microSD Access**](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Hidden-microSD-Slot-Access), The microSD is needed for updating the `Klipper MCU firmware`.
+  follow these instructions: [**Hidden microSD Access**](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Hidden-microSD-Slot-Access). The microSD is needed for updating the `Klipper MCU firmware`.
 - Connect the printer via **Ethernet**.
 
 ---
