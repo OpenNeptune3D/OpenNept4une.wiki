@@ -3,10 +3,8 @@
   <h1 align="center">Welcome to the OpenNept4une Wiki!</h1>
 </p>
 
-
-
-
 # Getting Started with OpenNept4une
+[Discord](https://discord.com/invite/X6kwchT6WM)
 
 ### Table of Contents
 - [Prerequisites](#prerequisites)
