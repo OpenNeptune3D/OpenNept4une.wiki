@@ -2,7 +2,7 @@
 
 Upon installing OpenNept4une, you'll receive the most current version of `printer.cfg`. This is occasionally refreshed with new features and therefore requires periodic updating to get the latest configurations & macros.
 
-## Preserving User-Calibrated Settings
+## User-Calibrated Settings
 During the initial setup of OpenNept4une, accessible via this Wiki, you'll conduct several calibrations detailed on the [Printer Calibration](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Printer-Calibration-%E2%80%90-Klipper-&-OrcaSlicer) page. Essential settings such as `bed_mesh`, `z_offset`, `PID tuning`, and `input_shaper` are automatically saved at the end of your `printer.cfg` under the `SAVE_CONFIG` section, which looks like this:
 
 `#*# <---------------------- SAVE_CONFIG ---------------------->`
