@@ -69,6 +69,17 @@ Input shaping is a technique used to mitigate printer vibrations and resonance, 
 
 ---
 
+## Adaptive Bed Meshing (Print Start):
+
+By default, Klipper adaptive bed meshing is enabled at the start of each print. To change this behaviour you can edit the following;
+- In OrcaSlicer, click the `edit` icon located between the `Printer` select dropdown and the `WiFi` symbol (top left corner of the interface).
+- Ensure the `Advanced` toggle is enabled (top right of new dialogue box)
+- Click the `Machine G-Code` tab
+- You can now edit the entry `BED_MESH=` within the `Machine Start G-code` section
+- The options are `adaptive`, `full` & `default` (`full` performs a complete mesh for each print, and `default` simply loads the saved bed mesh from your printer.cfg)
+
+---
+
 ## Saving Changes & Rebooting
 
 After adjusting configurations or completing calibration procedures:
