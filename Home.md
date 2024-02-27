@@ -62,16 +62,31 @@
   ```
   ~/OpenNept4une/OpenNept4une.sh
   ```
-  Select `Option (1)` to install the latest printer configurations and accept updates to other configurations as prompted  
- 
-### Update **Klipper MCUs**:  
-- After a reboot run  
+  Select `Option (1)` to install the latest printer configurations and accept updates to other configurations as prompted, accept the reboot prompt. 
+
+---
+
+## Update **Klipper MCUs**:  
+- After the reboot run  
   ```
   opennept4une
   ```  
 - Select Menu Option `4) Update MCU & Virtual MCU Firmware` to update MCUs. 
-- Select Option 4 `ALL` (If you don't have a pico USB accelerometer `Skip` when prompted)  
-- Follow the instructions within the script to complete  
+- Select Option 4 `ALL` 
+- The STM32 (main) MCU firmware `.bin` files will be generated first
+- Visit: `http://your_printer_ip/#/configure`
+- Click the `Firmware` folder in the `Configuration Files` column (left)
+- Right-click and Download `X_4.bin` and `elegoo_k1.bin`
+- Copy both files to a FAT32 formatted microSD card
+- Safely eject your microSD card (**don't insert into the printer just yet**)
+- Continue with the script (`y`)
+- If you don't have a pico/MellowFly USB accelerometer, enter `s` to Skip when prompted, otherwise connect the device in [`bootsel`](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Mellow-Fly%E2%80%90ADXL345-USB-Accelerometer) mode
+- The virtual MCU rpi firmware will now be generated and flashed automatically
+- After the auto reboot completes, power off the printer
+- Insert the microSD card once the printer is fully powered down
+- Power on the printer, then check the MCU versions in Fluidd's system tab (`v0.12.x`).
+- You can now remove the microSD from the printer
+- **Note:** One of the `.bin` files on the microSD will be renamed to `.CUR` if the update was successful.
 
 ---
 
@@ -91,6 +106,11 @@
   sudo armbian-config
   ``` 
   Then navigate to `Personal` > `Timezone`.
+
+### LED Configuration (For **`v1.1` N4 or N4Pro** users **ONLY**):
+  If LED control via `fluidd` is working, ignore this section.  
+  Otherwise, if you are having issues controlling LEDs on your `v1.1` N4 / N4Pro.  
+  Open your `printer.cfg` and navigate to `LED Config`, follow the instructions here to enable the `Alt LED Config`.
 
 ---
 
@@ -127,4 +147,3 @@
 [**Here**](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Reverting-back-to-Original-Elegoo-Firmware-&-Software)
 
 ---
- 
