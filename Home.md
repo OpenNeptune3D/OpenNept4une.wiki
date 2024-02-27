@@ -10,12 +10,12 @@
 - [Prerequisites](#prerequisites)
 - [Flashing OpenNept4une](#flashing-opennept4une)
 - [Initial Configurations & Updates](#initial-configurations--updates)
+- [Flashing / Updating Klipper MCUs](#flashing--updating-klipper-mcus)
 - [Post-Installation Setup](#post-installation-setup)
 - [Importing OrcaSlicer Profiles](#importing-orcaslicer-profiles)
 - [Klipper & OrcaSlicer Printer Calibration](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Printer-Calibration-%E2%80%90-Klipper-&-OrcaSlicer)
 - [Safely Powering Off your Printer](#safely-powering-off-your-printer)
 - [Recovery - Back to Factory](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Reverting-back-to-Original-Elegoo-Firmware-&-Software)
-- [Mellow Fly‐ADXL345 USB-C Accelerometer Config](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Mellow-Fly%E2%80%90ADXL345-USB-Accelerometer)
 ---
 
 ## Prerequisites
@@ -66,12 +66,12 @@
 
 ---
 
-## Update **Klipper MCUs**:  
+## Flashing / Updating **Klipper MCUs**:  
 - After the reboot run  
   ```
   opennept4une
   ```  
-- Select Menu Option `4) Update MCU & Virtual MCU Firmware` to update MCUs. 
+- Select Menu Option `4) Update MCU & Virtual MCU Firmware` to update MCUs
 - Select Option 4 `ALL` 
 - The STM32 (main) MCU firmware `.bin` files will be generated first
 - Visit: `http://your_printer_ip/#/configure`
@@ -107,10 +107,20 @@
   ``` 
   Then navigate to `Personal` > `Timezone`.
 
+### Webcam Configuration:
+- If you have a USB webcam connected, auto-configure with the following:  
+  ```
+  opennept4une
+  ``` 
+- Select `6) * Advanced Options Menu *`
+- Then `2) Webcam Auto-Config (Crowsnest)`
+- Note: fluidd might need to be refreshed in the browser
+
+
 ### LED Configuration (For **`v1.1` N4 or N4Pro** users **ONLY**):
-  If LED control via `fluidd` is working, ignore this section.  
-  Otherwise, if you are having issues controlling LEDs on your `v1.1` N4 / N4Pro.  
-  Open your `printer.cfg` and navigate to `LED Config`, follow the instructions here to enable the `Alt LED Config`.
+- If LED control via `fluidd` is working, ignore this section.  
+- Otherwise, if you are having issues controlling LEDs on your `v1.1` N4 / N4Pro.  
+- Open your `printer.cfg` and navigate to `LED Config`, follow the instructions there to enable the `Alt LED Config`.
 
 ---
 
