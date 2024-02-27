@@ -20,7 +20,7 @@ The update process automatically backs up your existing `printer.cfg` as `backup
 ---
 
 ## User's Custom Macro Location
-If you want to implement your own, additional macros. Please paste these into `user_settings.cfg`. The macros listed here will never be overwritten during a configuration update.
+If you want to implement your own, additional macros. Please paste these into `user_settings.cfg`. The macros listed here will take priority over any duplicates within `printer.cfg`. The `user_settings.cfg` will never be overwritten during a configuration update. 
 
 
 
