@@ -117,6 +117,11 @@
 - Then `2) Webcam Auto-Config (Crowsnest)`
 - Note: fluidd might need to be refreshed in the browser
 
+### Using Mainsail:
+- `fluidd` is the default web interface for this project, accessible at http://your_printer_ip/
+- That being said, `mainsail` comes pre-installed
+- Mainsail access via [http://my.mainsail.xyz/](http://my.mainsail.xyz/)
+- Enter your printer `IP address` (or hostname) in the `Hostname` field
 
 ### LED Configuration (For **`v1.1` N4 or N4Pro** users **ONLY**):
 - If LED control via `fluidd` is working, ignore this section.  
