@@ -1,5 +1,3 @@
-# NOT INTEGRATED YET (DEV ONLY)
-
 Upon installing OpenNept4une, you'll receive the most current version of `printer.cfg`. This is occasionally refreshed with new features and therefore requires periodic updating to get the latest configurations & macros.
 
 ## User-Calibrated Settings
