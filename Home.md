@@ -15,6 +15,7 @@
 - [Importing OrcaSlicer Profiles](#importing-orcaslicer-profiles)
 - [Klipper & OrcaSlicer Printer Calibration](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Printer-Calibration-%E2%80%90-Klipper-&-OrcaSlicer)
 - [Safely Powering Off your Printer](#safely-powering-off-your-printer)
+- [Keeping your Printer Updated](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Keeping-your-Printer-Updated)
 - [Recovery - Back to Factory](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Reverting-back-to-Original-Elegoo-Firmware-&-Software)
 ---
 
@@ -150,6 +151,11 @@
    Wait until the Green LEDs (visible under the printer) turn off  
    Then you can power off the machine at the mains power switch.  
    This ensures that changes stored in RAM are correctly written to the eMMC, preventing data loss.
+
+---
+
+## Keeping your Printer Updated
+[**Here**](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Keeping-your-Printer-Updated)
 
 ---
 
