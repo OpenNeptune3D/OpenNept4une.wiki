@@ -5,6 +5,7 @@
 - [Flow Rate Adjustment](#flow-rate-adjustment)
 - [Pressure Advance](#pressure-advance)
 - [Input Shaping](#input-shaping)
+- [Adaptive Meshing](#adaptive-bed-meshing-print-start)
 - [Saving Changes & Rebooting](#saving-changes--rebooting)
 
 ---
