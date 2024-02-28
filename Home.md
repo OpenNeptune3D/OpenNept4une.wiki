@@ -49,11 +49,12 @@
 ---
 
 ## Initial Configurations & Updates
-- Execute the **Kiauh script** with:  
+- Execute the **Kiauh script** (you may have to run the command again after it updates itself):  
   ```
   ~/kiauh/kiauh.sh
   ```
-- Select menu `Option 2`, update all programs, then exit kiauh.
+- Select menu `Option 2`, update all programs. It will take a while to check for updates on the first boot. 
+- Type (`a`) for `[Update all]` when prompted by `####### Perform action:`, then exit kiauh once complete.
 - Update and run the **OpenNept4une script**: 
   Copy and paste the following command into the terminal
   ``` 
