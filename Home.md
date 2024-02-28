@@ -68,7 +68,7 @@
 
 ---
 
-## Flashing / Updating **Klipper MCUs**:  
+## Flashing / Updating **Klipper MCUs**  
 - After the reboot run  
   ```
   opennept4une
@@ -133,7 +133,7 @@
 - Mainsail access via [http://my.mainsail.xyz/](http://my.mainsail.xyz/)
 - Enter your printer `IP address` (or hostname) in the `Hostname` field
 
-### Update remaining 3rd Party Modules
+### Update remaining 3rd Party Modules:
 - [Update Guide](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Keeping-your-Printer-Updated)
 
 ### LED Configuration (For **`v1.1` N4 or N4Pro** users **ONLY**):
