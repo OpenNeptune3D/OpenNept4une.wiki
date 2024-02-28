@@ -79,15 +79,16 @@
 - Visit: `http://your_printer_ip/#/configure`
 - Click the `Firmware` folder in the `Configuration Files` column (left)
 - Right-click and Download `X_4.bin` and `elegoo_k1.bin`
-- Copy both files to a FAT32 formatted microSD card
-- Safely eject your microSD card (**don't insert into the printer just yet**)
+- Copy both files to a `FAT32` formatted `microSD` card
+- Safely eject your `microSD` card (**don't insert into the printer just yet**)
 - Continue with the script (`y`)
-- If you don't have a pico/MellowFly USB accelerometer, enter `s` to Skip when prompted, otherwise connect the device in [`bootsel`](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Mellow-Fly%E2%80%90ADXL345-USB-Accelerometer) mode
+- If you don't have a `pico/MellowFly` USB accelerometer, enter `s` to Skip when prompted, otherwise connect the device in [`bootsel`](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Mellow-Fly%E2%80%90ADXL345-USB-Accelerometer) mode
 - The virtual MCU rpi firmware will now be generated and flashed automatically
-- After the auto reboot completes, power off the printer
-- Insert the microSD card once the printer is fully powered down
+- After the auto reboot completes enter `fluidd`, then Shutdown the host (top right `...`>`Host`>`Shutdown`)
+- (`Wait ~20s`) It is now safe to power off the printer at the power/mains switch
+- Insert the `microSD` card once the printer is fully powered down
 - Power on the printer, then check the MCU versions in Fluidd's system tab (`v0.12.x`).
-- You can now remove the microSD from the printer
+- You can now `remove` the `microSD` from the printer
 - **Note:** One of the `.bin` files on the microSD will be renamed to `.CUR` if the update was successful.
 
 ---
@@ -101,13 +102,21 @@
   ```
 - Select `Option (2)` in the OpenNept4une menu for WiFi and `Option (5)` for touch-screen install
 - Ensure your touch-screen is on the latest Elegoo firmware, either `UI v1.2.11` or `UI v1.2.12` [**Download Here**](https://github.com/OpenNeptune3D/display_connector/raw/dev/dev-resources/ui_1.2.11_231012.tft)
+- Reboot your printer with; 
+  ```   
+  sudo reboot
+  ```
 
 ### Timezone Configuration:
 - Set the correct timezone through **Armbian configuration**:  
   ```
   sudo armbian-config
   ``` 
-  Then navigate to `Personal` > `Timezone`.
+- Navigate to `Personal` > `Timezone` to set your zone.
+- Exit the menu then reboot your printer with; 
+  ```   
+  sudo reboot
+  ```
 
 ### Webcam Configuration:
 - If you have a USB webcam connected, auto-configure with the following:  
