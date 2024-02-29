@@ -10,9 +10,21 @@
 
 ---
 
+## Prerequisites:
+
+### - Ensure that the Bed Screw springs (or silicone spacers) are not overly compressed
+  
+Over-tightening the bed screws can cause the corners of the bed to warp/bend, causing a centre-high spot in your bed-mesh.  
+It's essential to understand that these screws should not be excessively tightened.  
+
+### - If the springs or spacers are significantly compressed
+
+Gently loosen the screws to reduce the compression, however, be cautious not to loosen them too much to avoid making the bed unstable.  
+Using silicone spacers allows for a slightly looser bed-screw than with springs. Once you've adjusted the screws, proceed with the rest of this calibration guide.
+
 ## Level Tuning Macros:
 
-Below are pre-configured macros in Fluidd for bed tuning and levelling. Begin these procedures after the bed has been heated.  
+Below are pre-configured macros in Fluidd for bed tuning and levelling.  
 (It's recommended to perform the Probe Z Offset while the printer is cold)  
 
 - **Bed Level Screws Tune:** `BED_LEVEL_SCREWS_TUNE`  
