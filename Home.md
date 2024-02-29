@@ -139,8 +139,19 @@
 ### LED Configuration (For **`v1.1` N4 or N4Pro** users **ONLY**):
 - If LED control via `fluidd` is working, ignore this section.  
 - Otherwise, if you are having issues controlling LEDs on your `v1.1` N4 / N4Pro.  
-- Open your `printer.cfg` and navigate to `LED Config`, follow the instructions there to enable the `Alt LED Config`.
+- Open your `user_settings.cfg` and paste the following.
+  ```
+  #############################################################################
+  #   Alt (v1.1) LED Config
+  #############################################################################
 
+   [output_pin Frame_Light]
+   pin: rpi:gpiochip2/gpio2
+
+   [output_pin Part_Light]
+   pin: rpi:gpiochip2/gpio15
+   ```
+ - Click `Save & Restart`
 ---
 
 ## Importing OrcaSlicer Profiles
