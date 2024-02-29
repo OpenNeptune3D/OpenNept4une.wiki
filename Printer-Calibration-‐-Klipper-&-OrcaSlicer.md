@@ -75,8 +75,13 @@ Pressure advance is a feature that compensates for filament compression and deco
 
 Input shaping is a technique used to mitigate printer vibrations and resonance, resulting in smoother surfaces and faster print speeds.
 
-- The system is pre-configured for SPI ADXL345 & Mellow Fly-ADXL345 accelerometers.  
-- For a detailed walkthrough, consult the [Klipper documentation on Resonance Compensation](https://www.klipper3d.org/Resonance_Compensation.html).  
+- The system is pre-configured for `SPI ADXL345` & `Mellow Fly-ADXL345` accelerometers.  
+- If you have a `Neptune 4 Plus or Max` you can simply run the following to calibrate the input shaper;
+  ```
+  SHAPER_CALIBRATE
+  ```
+- If you have a USB Mellow Fly-ADXL345, please check [**Here**](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Mellow-Fly%E2%80%90ADXL345-USB-Accelerometer).
+- For a detailed walkthrough, consult the [Klipper Docs on Input Shaper Auto Calibration](https://www.klipper3d.org/Measuring_Resonances.html#input-shaper-auto-calibration) / [Klipper Docs on Measuring Resonance](https://www.klipper3d.org/Measuring_Resonances.html#measuring-the-resonances_1)  
 
 ---
 
