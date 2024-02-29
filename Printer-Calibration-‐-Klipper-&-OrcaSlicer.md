@@ -12,14 +12,13 @@
 
 ## Prerequisites:
 
-### - Ensure the Bed Screw springs (or silicone spacers) are not overly compressed
+- **Ensure the Bed Screw springs (or silicone spacers) are not overly compressed**
   
-Over-tightening the bed screws can cause the corners of the bed to warp/bend, causing a centre-high spot in your bed-mesh. It's essential to understand that these screws should not be excessively tightened.  
+  Over-tightening the bed screws can cause the corners of the bed to warp/bend, causing a centre-high spot in your bed-mesh. It's essential to understand that these screws should not be excessively tightened.  
 
-### - If the springs or spacers are significantly compressed
+- **If the springs or spacers are significantly compressed**
 
-Gently loosen the screws to reduce the compression, however, be cautious not to loosen them too much to avoid making the bed unstable.  
-Using silicone spacers allows for a slightly looser bed-screw than with springs. Once you've adjusted the screws, proceed with the rest of this calibration guide.
+  Gently loosen the screws to reduce the compression, however, be cautious not to loosen them too much to avoid making the bed unstable. Using silicone spacers allows for a slightly looser bed-screw than with springs. Once you've adjusted the screws, proceed with the rest of this calibration guide.
 
 ## Level Tuning Macros:
 
