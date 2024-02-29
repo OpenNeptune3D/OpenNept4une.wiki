@@ -15,12 +15,25 @@ These settings are commented out (`#`) in the main body of the `printer.cfg` fil
   3. Choose `Option (1)` to install the latest printer configuration.
   4. You may skip additional config & dtb.
 
-The update process automatically backs up your existing `printer.cfg` as `backup-printer.cfg.bak` in the same directory, with subsequent backups numbered sequentially. It then integrates your previous `SAVE_CONFIG` settings into the new `printer.cfg` file, ensuring your calibrated data is preserved through the update.
+The update process automatically creates a back-up of your existing `printer.cfg` as `backup-printer.cfg.bak` in the same directory, with subsequent backups numbered sequentially. It then integrates your previous `SAVE_CONFIG` settings into the new `printer.cfg` file, ensuring your calibrated data is preserved through the update.
 
 ---
 
-## User's Custom Macro Location
-If you want to implement your own, additional macros. Please paste these into `user_settings.cfg`. The macros listed here will take priority over any duplicates within `printer.cfg`. The `user_settings.cfg` will never be overwritten during a configuration update. 
+## Making changes to the printer.cfg
+### Your Custom Macros:
+ - Insert any new or personal macros into the `user_settings.cfg` file. This file is specifically intended for your customisations, ensuring they remain separate from the default configuration.
+
+### Keeping your Modified Settings:
+ - If you've made changes to the `printer.cfg` file (Not values within `SAVE_CONFIG`) and want these changes to persist through future updates, copy the modified sections into `user_settings.cfg`. Alternatively, you can directly copy the sections you intend to modify from `printer.cfg` into `user_settings.cfg` and apply your changes there.
+
+When you place your custom settings/macros in `user_settings.cfg`, these entries override any matching ones found in `printer.cfg`, eliminating the need to delete or comment out the original entries in `printer.cfg`.
+
+The system is designed so that `user_settings.cfg` is not affected by updates to the printer's configuration, ensuring that your customisations and additions remain intact.
+
+
+ 
+
+
 
 
 
