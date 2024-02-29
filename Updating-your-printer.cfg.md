@@ -9,16 +9,6 @@ These settings are commented out (`#`) in the main body of the `printer.cfg` fil
 
 ---
 
-## How to Update your OpenNept4une printer.cfg
-  1. Access your printer via `SSH`.
-  2. Execute the `opennept4une` command.
-  3. Choose `Option (1)` to install the latest printer configuration.
-  4. You may skip additional config & dtb.
-
-The update process automatically creates a back-up of your existing `printer.cfg` as `backup-printer.cfg.bak` in the same directory, with subsequent backups numbered sequentially. It then integrates your previous `SAVE_CONFIG` settings into the new `printer.cfg` file, ensuring your calibrated data is preserved through the update.
-
----
-
 ## Making changes to the printer.cfg
 ### Your Custom Macros:
  - Insert any new or personal macros into the `user_settings.cfg` file. This file is specifically intended for your customisations, ensuring they remain separate from the default configuration.
@@ -29,6 +19,16 @@ The update process automatically creates a back-up of your existing `printer.cfg
 When you place your custom settings/macros in `user_settings.cfg`, these entries override any matching ones found in `printer.cfg`, eliminating the need to delete or comment out the original entries in `printer.cfg`.
 
 The system is designed so that `user_settings.cfg` is not affected by updates to the printer's configuration, ensuring that your customisations and additions remain intact.
+
+---
+
+## How to Update your OpenNept4une printer.cfg
+  1. Access your printer via `SSH`.
+  2. Execute the `opennept4une` command.
+  3. Choose `Option (1)` to install the latest printer configuration.
+  4. You may skip additional config & dtb.
+
+The update process automatically creates a back-up of your existing `printer.cfg` as `backup-printer.cfg.bak` in the same directory, with subsequent backups numbered sequentially. It then integrates your previous `SAVE_CONFIG` settings into the new `printer.cfg` file, ensuring your calibrated data is preserved through the update.
 
 
  
