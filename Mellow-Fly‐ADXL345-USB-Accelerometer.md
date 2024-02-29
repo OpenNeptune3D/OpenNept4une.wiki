@@ -48,7 +48,7 @@ Move the sensor to the `Y axis` (Bed) then run.
 ```
 SHAPER_CALIBRATE AXIS=Y
 ```
-
+[**Klipper documentation on Measuring Resonances**](https://www.klipper3d.org/Measuring_Resonances.html#input-shaper-auto-calibration)  
 [**Klipper Docs on Resonance**](https://www.klipper3d.org/Measuring_Resonances.html#input-shaper-auto-calibration)
 
 **NOTE** After performing the input shaping you should comment out **(add # before)** `[include adxl.cfg]` at the top of your `printer.cfg`.   Then un-comment **(remove # before)** the whole `SPI Accelerometer Configuration` section.  
