@@ -12,7 +12,7 @@
 
 ## Prerequisites:
 
-### - Ensure that the Bed Screw springs (or silicone spacers) are not overly compressed
+### - Ensure the Bed Screw springs (or silicone spacers) are not overly compressed
   
 Over-tightening the bed screws can cause the corners of the bed to warp/bend, causing a centre-high spot in your bed-mesh.  
 It's essential to understand that these screws should not be excessively tightened.  
