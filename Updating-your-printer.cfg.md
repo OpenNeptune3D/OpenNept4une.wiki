@@ -20,6 +20,11 @@ When you place your custom settings/macros in `user_settings.cfg`, these entries
 
 The system is designed so that `user_settings.cfg` is not affected by updates to the printer's configuration, ensuring that your customisations and additions remain intact.
 
+### Example `user_settings.cfg`  
+This example shows how one might use the `user_settings.cfg` to disable both beeper `PAUSE_TUNE` / `END_TUNE` & Make changes to the default firmware retraction settings.  
+
+<img width="860" alt="Screenshot 2024-03-02 at 10 28 58" src="https://github.com/OpenNeptune3D/OpenNept4une/assets/89969229/32f625cf-d2c3-45fc-8ddb-b641a195e750">
+
 ---
 
 ## How to Update your OpenNept4une printer.cfg
