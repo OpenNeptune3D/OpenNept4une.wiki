@@ -1,0 +1,43 @@
+## All slicer profiles must have the following configured within Machine Start Gcode  
+### (in the slicer profile **not** printer.cfg)
+
+### Machine end G-code:
+```
+PRINT_END
+```
+### Pause G-code:
+```
+PAUSE
+```
+### Change filament G-code:
+```
+M600
+```
+### Machine start G-code (Slicer Dependant):
+
+#### Orca Slicer 
+```
+;Nozzle diameter = [nozzle_diameter]
+;Filament type = [filament_type]
+;Filament name = [filament_vendor] 
+;Filament weight = [filament_density]
+PRINT_START BED_TEMP=[hot_plate_temp_initial_layer] EXTRUDER_TEMP=[nozzle_temperature_initial_layer] AREA_START={first_layer_print_min[0]},{first_layer_print_min[1]} AREA_END={first_layer_print_max[0]},{first_layer_print_max[1]} BED_MESH=adaptive
+```
+
+#### PrusaSlicer
+```
+;Nozzle diameter = [nozzle_diameter]
+;Filament type = [filament_type]
+;Filament name = [filament_vendor]
+;Filament weight = [filament_density]
+PRINT_START BED_TEMP=[first_layer_bed_temperature] EXTRUDER_TEMP=[first_layer_temperature] AREA_START={first_layer_print_min[0]},{first_layer_print_min[1]} AREA_END={first_layer_print_max[0]},{first_layer_print_max[1]} BED_MESH=adaptive
+```
+
+#### Cura (N4Pro - Zoned Bed Heating wont work)
+```
+;Nozzle diameter = {machine_nozzle_size}
+;Filament type = {material_type}
+;Filament name = {material_brand}
+;Filament weight = {material_density}
+PRINT_START BED_TEMP={material_bed_temperature_layer_0} EXTRUDER_TEMP={material_print_temperature_layer_0} BED_MESH=adaptive
+```
