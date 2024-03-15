@@ -26,6 +26,8 @@ PRINT_START BED_TEMP=[hot_plate_temp_initial_layer] EXTRUDER_TEMP=[nozzle_temper
 
 #### PrusaSlicer
 ```
+M104 S0
+M140 S0
 ;Nozzle diameter = [nozzle_diameter]
 ;Filament type = [filament_type]
 ;Filament name = [filament_vendor]
@@ -35,6 +37,8 @@ PRINT_START BED_TEMP=[first_layer_bed_temperature] EXTRUDER_TEMP=[first_layer_te
 
 #### Cura (N4Pro - Zoned Bed Heating wont work)
 ```
+M104 S0
+M140 S0
 ;Nozzle diameter = {machine_nozzle_size}
 ;Filament type = {material_type}
 ;Filament name = {material_brand}
