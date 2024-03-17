@@ -25,9 +25,8 @@ PRINT_START BED_TEMP=[hot_plate_temp_initial_layer] EXTRUDER_TEMP=[nozzle_temper
 ```
 
 #### PrusaSlicer
+##### **Note** enable `expert` mode in the slicer, then deselect `Emit temperature commands automatically` under Start G-Code options.
 ```
-M104 S0
-M140 S0
 ;Nozzle diameter = [nozzle_diameter]
 ;Filament type = [filament_type]
 ;Filament name = [filament_vendor]
