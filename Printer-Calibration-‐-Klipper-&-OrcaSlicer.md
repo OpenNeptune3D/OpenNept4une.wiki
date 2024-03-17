@@ -95,6 +95,7 @@ By default, Klipper adaptive bed meshing is enabled at the start of each print. 
 - The options are `adaptive`, `full` & `default` (`full` performs a complete mesh for each print, and `default` simply loads the saved bed mesh from your printer.cfg)
 
 Remark: Do not enable KAMP adaptive mesh.
+
 ---
 
 ## Saving Changes & Rebooting
