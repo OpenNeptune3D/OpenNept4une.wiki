@@ -2,10 +2,13 @@
 ### Table of Contents
 - [Level Tuning Macros](#level-tuning-macros)
 - [PID Tuning Macros](#pid-tuning-macros)
+- [First Layer Test Print](#first-layer-test-print)
 - [Flow Rate Adjustment](#flow-rate-adjustment)
+- [Setting Z-Hop in the Slicer](#setting-z-Hop-in-the-slicer)
 - [Pressure Advance](#pressure-advance)
 - [Input Shaping](#input-shaping)
 - [Adaptive Meshing](#adaptive-bed-meshing-print-start)
+- [Axis Twist Compensation Macro](#axis-twist-compensation-macro)
 - [Saving Changes & Rebooting](#saving-changes--rebooting)
 
 ---
@@ -126,6 +129,13 @@ Input shaping is a technique used to mitigate printer vibrations and resonance, 
   ```
 - If you have a USB Mellow Fly-ADXL345, please check [**Here**](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Mellow-Fly%E2%80%90ADXL345-USB-Accelerometer).
 - For a detailed walkthrough, consult the [Klipper Docs on Input Shaper Auto Calibration](https://www.klipper3d.org/Measuring_Resonances.html#input-shaper-auto-calibration) / [Klipper Docs on Measuring Resonance](https://www.klipper3d.org/Measuring_Resonances.html#measuring-the-resonances_1)  
+
+---
+
+## Axis Twist Compensation Macro:
+
+This macro is preconfigured in Fluidd as `AXIS_TWIST_COMP_TUNE`. Only necessary if you are still having first layer issues. 
+[Klipper Docs](https://www.klipper3d.org/Axis_Twist_Compensation.html#axis-twist-compensation)
 
 ---
 
