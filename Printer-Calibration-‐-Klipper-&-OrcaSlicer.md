@@ -30,7 +30,7 @@ Below are pre-configured macros buttons in Fluidd for bed tuning and levelling.
   
   Click `Retry` after each round of adjustments. 
  
-  **Note** for N4Plus & N4Max there are 2x center bed mounting posts. To lower the height of one of these points you can slightly tighten the relevant hex key under the PEI sheet. Ideally, these two posts should be shimmed to be level with each other (the bed needs removing).  
+  **Note** for N4Plus & N4Max there are 2x center bed mounting posts. To lower the height of one of these points you can slightly tighten the relevant hex key under the PEI sheet. Ideally, these two posts should be shimmed to be level with each other (to shim these the bed needs disassembling).  
 
 - **Calibrate Probe Z Offset:** `CALIBRATE_PROBE_Z_OFFSET`  
   Perform this test cold, using the paper thickness test.  
