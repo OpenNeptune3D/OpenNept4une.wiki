@@ -26,9 +26,11 @@ Below are pre-configured macros buttons in Fluidd for bed tuning and levelling.
 (It's recommended to perform the Probe Z Offset while the printer is cold)  
 
 - **Bed Level Screws Tune:** `BED_LEVEL_SCREWS_TUNE`  
-  Adjust bed levelling screws using the bed probe. More info within [Klippers Documentation](https://www.klipper3d.org/Manual_Level.html#adjusting-bed-leveling-screws-using-the-bed-probe).  
-  Click `Retry` after each round of adjustments.  
-**Note** for N4Plus & N4Max there are 2x center bed mounting posts. To lower the height of one of these points you can slightly tighten the relevant hex key under the PEI sheet. Ideally, these two posts should be shimmed to be level with each other (the bed needs removing).  
+  Adjust bed levelling screws using the bed probe.
+  
+  Click `Retry` after each round of adjustments. 
+ 
+  **Note** for N4Plus & N4Max there are 2x center bed mounting posts. To lower the height of one of these points you can slightly tighten the relevant hex key under the PEI sheet. Ideally, these two posts should be shimmed to be level with each other (the bed needs removing).  
 
 - **Calibrate Probe Z Offset:** `CALIBRATE_PROBE_Z_OFFSET`  
   Perform this test cold, using the paper thickness test.  
@@ -57,15 +59,15 @@ Save your changes within the Fluidd interface to ensure they are not lost.
 
 ## First Layer Test Print:
 
-Please reffer to this guide on [PEI surface preperation](https://ellis3dp.com/Print-Tuning-Guide/articles/build_surface_prep_handling.html)
+Please refer to this guide on [PEI surface preparation](https://ellis3dp.com/Print-Tuning-Guide/articles/build_surface_prep_handling.html)
 
 Once the PEI is clean you can begin testing the [First Layer Squish](https://ellis3dp.com/Print-Tuning-Guide/articles/first_layer_squish.html#method).  
 
-**Note** in the provided `OrcaSlicer profiles` the first layer is alredy set above `0.25mm` &
-the first layer width is already above `120%` of a 0.4mm nozzle so dont change the slicer values during this test.
+**Note** In the provided `OrcaSlicer profiles` the first layer is already set above `0.25mm` &
+the first layer width is already above `120%` of a 0.4mm nozzle so don't change the slicer values during this test.
 I have made a [`First_Layer_Patch-0.28mm.stl`](pictures/First_Layer_Patch-0.28mm.stl).  
 
-Dont forget to issue a `Z_OFFSET_APPLY_PROBE` and `SAVE_CONFIG` after live adjusting your `z_offset` via the Fluidd GUI.
+Don't forget to issue a `Z_OFFSET_APPLY_PROBE` and `SAVE_CONFIG` after live adjusting your `z_offset` via the Fluidd GUI.
 
 ---
 
@@ -102,7 +104,7 @@ For prints with tall, thin parts, Z-hop can prevent the nozzle from knocking ove
 - Increased Print Times: Z-hop adds extra movements for the Z-axis, which can significantly increase the overall print time, especially for models requiring frequent travel moves.
 - Potential Z-Axis Oozing: If the retraction settings are not optimized, Z-hop could lead to stringing or oozing because the nozzle is lifted away from the print surface, giving the filament more opportunity to leak out.
 - Extra Wear on the Z-Axis: Frequent Z-hop movements can lead to additional wear on the Z-axis components over time.
-If you still notice excessive nozzle drag on surfaces / walls (infil is ok in most cases).
+If you still notice excessive nozzle drag on surfaces/walls (infill is ok in most cases).
 
 ---
 
