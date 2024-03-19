@@ -134,8 +134,11 @@ Input shaping is a technique used to mitigate printer vibrations and resonance, 
 
 ## Axis Twist Compensation Macro:
 
-This macro is preconfigured in Fluidd as `AXIS_TWIST_COMP_TUNE`. Only necessary if you are still having first layer issues. 
+This is only necessary if you are still having first-layer issues.  
+This macro is preconfigured in Fluidd as `AXIS_TWIST_COMP_TUNE`.   
 [Klipper Docs](https://www.klipper3d.org/Axis_Twist_Compensation.html#axis-twist-compensation)
+
+This could make print quality worse if not required. To disable this feature remove the relevant lines from the grey area at the end of your `printer.cfg` then click `Save & Restart`
 
 ---
 
