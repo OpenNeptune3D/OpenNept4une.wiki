@@ -22,19 +22,20 @@
 
 ## Level Tuning Macros:
 
-Below are pre-configured macros in Fluidd for bed tuning and levelling.  
+Below are pre-configured macros buttons in Fluidd for bed tuning and levelling.  
 (It's recommended to perform the Probe Z Offset while the printer is cold)  
 
 - **Bed Level Screws Tune:** `BED_LEVEL_SCREWS_TUNE`  
-  Adjust bed levelling screws using the bed probe as detailed in the [Klipper Documentation](https://www.klipper3d.org/Manual_Level.html#adjusting-bed-leveling-screws-using-the-bed-probe).  
-  Rerun this macro after each round of adjustments.  
+  Adjust bed levelling screws using the bed probe. More info within [Klippers Documentation](https://www.klipper3d.org/Manual_Level.html#adjusting-bed-leveling-screws-using-the-bed-probe).  
+  Click `Retry` after each round of adjustments.  
+**Note** for N4Plus & N4Max there are 2x center bed mounting posts. To lower the height of one of these points you can slightly tighten the relevant hex key under the PEI sheet. Ideally, these two posts should be shimmed to be level with each other (the bed needs removing).  
 
 - **Calibrate Probe Z Offset:** `CALIBRATE_PROBE_Z_OFFSET`  
   Perform this test cold, using the paper thickness test.  
   Once you determine a value, click "Accept" and run a `SAVE_CONFIG` command.  
 
 - **Auto Full Bed Level:** `AUTO_FULL_BED_LEVEL`  
-  Although not required due to the use of dynamic meshes before printing, this macro is useful for assessing the overall bed level.  
+  Although not required due to the use of `adaptive meshing` during print start, this macro is useful for assessing the overall bed level.  
   Remember to "Save Config & Restart" afterwards.  
 
 ---
@@ -46,7 +47,7 @@ Use the following macros to conduct PID tuning for different components of your 
 
 - `PID_TUNE_EXTRUDER`: This macro fine-tunes the extruder's temperature control, crucial for consistent filament melting and flow.
 
-- `PID_TUNE_BED`: Targets the print bed (inner bed on N4Pro), optimizing temperature stability and uniformity across commonly used print areas.
+- `PID_TUNE_BED`: Targets the print bed (inner bed on N4Pro), optimising temperature stability and uniformity across commonly used print areas.
 
 - `PID_TUNE_OUTER_BED`: Exclusive to N4Pro models, this macro extends PID tuning to the bed's outer regions, enhancing temperature management for larger prints that occupy the full bed.  
 
@@ -54,13 +55,54 @@ Save your changes within the Fluidd interface to ensure they are not lost.
 
 ---
 
+## First Layer Test Print:
+
+Please reffer to this guide on [PEI surface preperation](https://ellis3dp.com/Print-Tuning-Guide/articles/build_surface_prep_handling.html)
+
+Once the PEI is clean you can begin testing the [First Layer Squish](https://ellis3dp.com/Print-Tuning-Guide/articles/first_layer_squish.html#method).  
+
+**Note** in the provided `OrcaSlicer profiles` the first layer is alredy set above `0.25mm` &
+the first layer width is already above `120%` of a 0.4mm nozzle so dont change the slicer values during this test.
+I have made a [`First_Layer_Patch-0.28mm.stl`](pictures/First_Layer_Patch-0.28mm.stl).  
+
+Dont forget to issue a `Z_OFFSET_APPLY_PROBE` and `SAVE_CONFIG` after live adjusting your `z_offset` via the Fluidd GUI.
+
+---
+
 ## Flow Rate Adjustment:
 
-Optimizing the flow rate is crucial for achieving accurate filament extrusion volumes, directly impacting print strength and dimensional accuracy.  
+Optimizing the flow rate is essential for reducing nozzle drag across the part. Fine-tuning this aspect helps ensure precise filament extrusion volumes, which directly affects the print's strength and dimensional accuracy.
+
 Follow the [OrcaSlicer Fine Tuning guidelines](https://github.com/SoftFever/OrcaSlicer/wiki/Calibration#Flow-rate) to adjust the flow rate.
 
-- Explore the other tuning methods within this link although `pressure advance tuning` is best done via the method below.  
-- Consider temporarily disabling firmware retraction when performing retraction tuning, as it can influence the outcomes of your tuning efforts.
+- Explore the other tuning methods within this link although `pressure advance tuning` is best done via the method further down this guide [Pressure Advance](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Printer-Calibration-%E2%80%90-Klipper-%26-OrcaSlicer/_edit#pressure-advance).  
+
+- During any retraction or stringing tower tuning, it's advisable to temporarily disable the firmware retraction feature. 
+You can do this by commenting out the `firmware retraction` section in your `printer.cfg`, and also unchecking the `firmware retraction` option in your slicer settings. 
+This step is necessary because the slicer needs to adjust retraction values for each layer.
+Once you have found your ideal values, you can re-enable `firmware retraction` in the Slicer & update the values and un-comment the `firmware retraction` section in your `printer.cfg` or `user_settings.cfg`
+
+---
+
+## Setting Z-Hop in the Slicer
+
+Depending on the infill you are using and if using tree supports it may be necessary to enable Z-Hop in the slicer. This will prevent small parts from being knocked off the PEI or tree supports from becoming dislodged.  
+
+The zhop setting in OrcaSlicer is found under `Printer Settings` > `(Enable Advanced toggle)` > `Extruder` > `Z hop when retracting`.  
+
+A value of `0.3mm - 0.6mm` should be sufficient.
+
+### Pros of Z-Hop:
+- Reduced Scratching and Dragging: 
+Z-hop minimizes the nozzle's contact with the print, reducing the chance of scratching or dragging across the surface or completed parts of the print. This is particularly useful for prints with high detail or those that are densely packed on the build plate.
+- Better for Tall, Thin Features: 
+For prints with tall, thin parts, Z-hop can prevent the nozzle from knocking over or damaging these features as it moves between them.
+
+### Cons of Z-Hop:
+- Increased Print Times: Z-hop adds extra movements for the Z-axis, which can significantly increase the overall print time, especially for models requiring frequent travel moves.
+- Potential Z-Axis Oozing: If the retraction settings are not optimized, Z-hop could lead to stringing or oozing because the nozzle is lifted away from the print surface, giving the filament more opportunity to leak out.
+- Extra Wear on the Z-Axis: Frequent Z-hop movements can lead to additional wear on the Z-axis components over time.
+If you still notice excessive nozzle drag on surfaces / walls (infil is ok in most cases).
 
 ---
 
