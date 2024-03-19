@@ -64,7 +64,7 @@ Save your changes within the Fluidd interface to ensure they are not lost.
 
 Please refer to this guide on [PEI surface preparation](https://ellis3dp.com/Print-Tuning-Guide/articles/build_surface_prep_handling.html)
 
-Once the PEI is clean you can begin testing the [First Layer Squish](https://ellis3dp.com/Print-Tuning-Guide/articles/first_layer_squish.html#method).  
+Once the PEI is clean you can begin testing the [First Layer Squish](https://ellis3dp.com/Print-Tuning-Guide/articles/first_layer_squish.html#method). It's unlikely to achieve perfect results on the first attempt, but this will serve as a starting point for further refinement throughout this guide.
 
 **Note** In the provided `OrcaSlicer profiles` the first layer is already set above `0.25mm` &
 the first layer width is already above `120%` of a 0.4mm nozzle so don't change the slicer values during this test.
