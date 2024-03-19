@@ -77,7 +77,7 @@ Optimizing the flow rate is essential for reducing nozzle drag across the part. 
 
 Follow the [OrcaSlicer Fine Tuning guidelines](https://github.com/SoftFever/OrcaSlicer/wiki/Calibration#Flow-rate) to adjust the flow rate.
 
-- Explore the other tuning methods within this link although `pressure advance tuning` is best done via the method further down this guide [Pressure Advance](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Printer-Calibration-%E2%80%90-Klipper-%26-OrcaSlicer/_edit#pressure-advance).  
+- Explore the other tuning methods within this link although `pressure advance tuning` is best done via the method further down this guide [Pressure Advance](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Printer-Calibration-%E2%80%90-Klipper-%26-OrcaSlicer/#pressure-advance).  
 
 - During any retraction or stringing tower tuning, it's advisable to temporarily disable the firmware retraction feature. 
 You can do this by commenting out the `firmware retraction` section in your `printer.cfg`, and also unchecking the `firmware retraction` option in your slicer settings. 
