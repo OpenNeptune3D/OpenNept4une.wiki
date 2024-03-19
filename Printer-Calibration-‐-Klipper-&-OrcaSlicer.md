@@ -65,7 +65,7 @@ Once the PEI is clean you can begin testing the [First Layer Squish](https://ell
 
 **Note** In the provided `OrcaSlicer profiles` the first layer is already set above `0.25mm` &
 the first layer width is already above `120%` of a 0.4mm nozzle so don't change the slicer values during this test.
-I have made a [`First_Layer_Patch-0.28mm.stl`](pictures/First_Layer_Patch-0.28mm.stl).  
+I have made a [`First_Layer_Patch-0.28mm.stl`](https://github.com/OpenNeptune3D/OpenNept4une/blob/dev/pictures/First_Layer_Patch-0.28mm.stl).  
 
 Don't forget to issue a `Z_OFFSET_APPLY_PROBE` and `SAVE_CONFIG` after live adjusting your `z_offset` via the Fluidd GUI.
 
