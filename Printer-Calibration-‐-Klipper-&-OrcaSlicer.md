@@ -4,6 +4,7 @@
 - [PID Tuning Macros](#pid-tuning-macros)
 - [First Layer Test Print](#first-layer-test-print)
 - [Flow Rate Adjustment](#flow-rate-adjustment)
+- [Firmware Retraction Values](#firmware-retraction-values)
 - [Setting Z-Hop in the Slicer](#setting-z-Hop-in-the-slicer)
 - [Pressure Advance](#pressure-advance)
 - [Input Shaping](#input-shaping)
@@ -80,11 +81,21 @@ Optimizing the flow rate is essential for reducing nozzle drag across the part. 
 
 Follow the [OrcaSlicer Fine Tuning guidelines](https://github.com/SoftFever/OrcaSlicer/wiki/Calibration#Flow-rate) to adjust the flow rate.
 
-- Explore the other tuning methods within this link although `pressure advance tuning` is best done via the method further down this guide [Pressure Advance](#pressure-advance).  
+- Explore the other tuning methods within this link although `pressure advance tuning` is best done via the method further down this guide [Pressure Advance](#pressure-advance). 
 
-- During any retraction or stringing tower tuning, it's advisable to temporarily disable the firmware retraction feature. 
+---
+
+## Firmware Retraction Values:
+
+Retraction values are set within the Slicers `Filament Profile` > `Setting Overrides`.
+You should only set or edit;
+- `Retraction: Length, Speed`
+- `Deretract: Extra Length on Restart & Speed`
+
+During any retraction or stringing tower tuning, it's advisable to temporarily disable the firmware retraction feature. This step is necessary because the slicer needs to adjust retraction values for each layer.  
+
 You can do this by commenting out the `firmware retraction` section in your `printer.cfg`, and also unchecking the `firmware retraction` option in your slicer settings. 
-This step is necessary because the slicer needs to adjust retraction values for each layer.
+
 Once you have found your ideal values, you can re-enable `firmware retraction` in the Slicer & update the values and un-comment the `firmware retraction` section in your `printer.cfg` or `user_settings.cfg`
 
 ---
@@ -113,7 +124,14 @@ If you still notice excessive nozzle drag on surfaces/walls (infill is ok in mos
 
 ## Pressure Advance:
 
-Pressure advance is a feature that compensates for filament compression and decompression dynamics, improving print corners and overall quality.  
+Pressure advance is a feature that compensates for filament compression and decompression dynamics, improving print corners and overall quality.
+
+The value for setting pressure advance is set within the Slicers `Filament Profile` > `Advanced` > `Filament Start G-code`.  
+Ignore the value within the `printer.cfg` this is just a default value if one isn't is specified here.
+```
+SET_PRESSURE_ADVANCE ADVANCE=0.02725 SMOOTH_TIME=0.02
+```
+You'll need to comment out the line above when tuning pressure advance, don't forget to re-enable with your new values.
 
 - Refer to the [Klipper documentation on Pressure Advance](https://www.klipper3d.org/Pressure_Advance.html) for a comprehensive tuning guide.    
 ---
