@@ -1,6 +1,14 @@
 ## All slicer profiles must have the following configured within Machine Start Gcode  
 ### (in the slicer profile **not** printer.cfg)
 
+### Slicer Toggle Settings:
+- Enable Slicers Expert Mode / Advanced Mode
+- Enable Firmware Retraction
+- Ensure Pressure Advance is disabled
+- Set G-code flavour to `Klipper`
+
+---
+
 ### Machine end G-code:
 ```
 PRINT_END
@@ -13,6 +21,9 @@ PAUSE
 ```
 M600
 ```
+
+---
+
 ### Machine start G-code (Slicer Dependant):
 
 #### Orca Slicer 
@@ -44,11 +55,26 @@ M140 S0
 ;Filament weight = {material_density}
 PRINT_START BED_TEMP={material_bed_temperature_layer_0} EXTRUDER_TEMP={material_print_temperature_layer_0} BED_MESH=adaptive
 ```
+
+---
+
 ### Filament start G-code (Slicer Dependant):
 
-#### PrusaSlicer
-##### **Note** Enable `expert` mode in the slicer, then enable Filament Setting Overrides for `retraction length`, `retraction speed`, `deretract length` & `detretract speed`.
+#### Orca Slicer: (Credit: Dasky)
+##### **Note** Enable `Advanced` mode in the slicer, then enable Filament Setting Overrides for `retraction length`, `retraction speed`, `deretract length` & `detretract speed`.  
 
+Within the Filament profile `Advanced` tab, enter the following within `Filament Start G-code`
+```
+; filament start gcode
+SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length] RETRACT_SPEED=[filament_retraction_speed] UNRETRACT_EXTRA_LENGTH=[retract_restart_extra] UNRETRACT_SPEED=[filament_deretraction_speed]
+SET_PRESSURE_ADVANCE ADVANCE=0.02725 SMOOTH_TIME=0.02
+```
+
+#### PrusaSlicer: (Credit: Prof. Dr. YoMan)
+##### **Note** Enable `Expert` mode in the slicer, then enable Filament Setting Overrides for `retraction length`, `retraction speed`, `deretract length` & `detretract speed`.  
+
+Within the Filament profile `Advanced` tab, enter the following within `Filament Start G-code`
 ```
 SET_RETRACTION RETRACT_LENGTH=[filament_retract_length[current_extruder]] RETRACT_SPEED=[filament_retract_speed[current_extruder]] UNRETRACT_EXTRA_LENGTH=[filament_retract_restart_extra[current_extruder]] UNRETRACT_SPEED=[filament_deretract_speed[current_extruder]]
+SET_PRESSURE_ADVANCE ADVANCE=0.02725 SMOOTH_TIME=0.02
 ```
