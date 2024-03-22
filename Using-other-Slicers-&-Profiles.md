@@ -25,7 +25,7 @@ PRINT_START BED_TEMP=[hot_plate_temp_initial_layer] EXTRUDER_TEMP=[nozzle_temper
 ```
 
 #### PrusaSlicer
-##### **Note** enable `expert` mode in the slicer, then deselect `Emit temperature commands automatically` under Start G-Code options.
+##### **Note** Enable `expert` mode in the slicer, then deselect `Emit temperature commands automatically` under Start G-Code options.
 ```
 ;Nozzle diameter = [nozzle_diameter]
 ;Filament type = [filament_type]
@@ -43,4 +43,12 @@ M140 S0
 ;Filament name = {material_brand}
 ;Filament weight = {material_density}
 PRINT_START BED_TEMP={material_bed_temperature_layer_0} EXTRUDER_TEMP={material_print_temperature_layer_0} BED_MESH=adaptive
+```
+### Filament start G-code (Slicer Dependant):
+
+#### PrusaSlicer
+##### **Note** Enable `expert` mode in the slicer, then enable Filament Setting Overrides for `retraction length`, `retraction speed`, `deretract length` & `detretract speed`.
+
+```
+SET_RETRACTION RETRACT_LENGTH=[filament_retract_length[current_extruder]] RETRACT_SPEED=[filament_retract_speed[current_extruder]] UNRETRACT_EXTRA_LENGTH=[filament_retract_restart_extra[current_extruder]] UNRETRACT_SPEED=[filament_deretract_speed[current_extruder]]
 ```
