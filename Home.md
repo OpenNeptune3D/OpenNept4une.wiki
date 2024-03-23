@@ -45,6 +45,7 @@
   a. Use your router's web interface > DHCP lease table.  
   b. Or use [**AngryIP**](https://angryip.org/download/) (`Settings Cog` > `Ports` > Clear `port selection` entries, type `7125`, `Ok`, then `Start`)
 - Power on the printer and connect via SSH using: `ssh mks@YOUR-PRINTERS-IP`. Password: `makerbase`.
+- If your eMMC is a different size than the image expand your partition to take advantage of additional space.  `sudo systemctl start armbian-resize-filesystem` Some sources suggest this is automatic others do not.
 
 ---
 
