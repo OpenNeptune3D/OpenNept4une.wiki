@@ -96,12 +96,17 @@
 
 ## Post-Installation Setup
 
-### Configure WiFi & Install the display (Touch-screen): 
+### Configure WiFi: 
 - To configure WiFi / to install the touch-screen service, re-run;  
   ```
   opennept4une
   ```
-- Select `Option (2)` in the OpenNept4une menu for WiFi and `Option (5)` for touch-screen install
+- Select `Option (2)` in the OpenNept4une menu for WiFi. (WiFi credentials with spaces / some special characters may cause failure to authenticate or connect).
+- Once connected, consider logging into your WiFi router and enabling a static IP address for your printer on the LAN. This will prevent the IP address from changing over time. (usually within DHCP setting).
+
+### Install Touchscreen Display Service:
+
+- Select `Option (5)` for touch-screen install
 - Ensure your touch-screen is on the latest Elegoo firmware, either `UI v1.2.11` or `UI v1.2.12` [**Download Here**](https://github.com/OpenNeptune3D/display_connector/raw/dev/dev-resources/ui_1.2.11_231012.tft)
 - Reboot your printer with; 
   ```   
