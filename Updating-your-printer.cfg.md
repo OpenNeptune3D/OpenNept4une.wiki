@@ -20,9 +20,13 @@ Note: if adjustments are within section headers with square brackets e.g. `[prob
 
 When you place your custom settings/macros in `user_settings.cfg`, these entries override any matching ones found in `printer.cfg`, eliminating the need to delete or comment out the original entries in `printer.cfg`. The system is designed so that `user_settings.cfg` is not affected by updates to the printer's configuration, ensuring that your customisations and additions remain intact.
 
-The example `user_settings.cfg` below shows various changes a user may want to adjust. Disabling interpolation & stealthChop for X & Y, Increasing the machines `idle timeout` duration, fine-tuning the extruder's rotation distance or removing the beeper tones from print pause and end.
+The example `user_settings.cfg` below show how one would make some specific changes (these are random examples not necessarily typical changes).
+- Increasing Microsteps whilst disabling interpolation & stealthChop for X & Y
+- Increasing the machines `idle timeout` duration
+- Fine-tuning the extruder's rotation distance
+- Removing the beeper tones from print pause & end
 
-<img width="812" alt="Screenshot 2024-03-28 at 14 44 48" src="https://github.com/OpenNeptune3D/OpenNept4une/assets/89969229/1a9f84ae-807d-4190-a8aa-d35be193d4fb">
+<img width="824" alt="Screenshot 2024-03-28 at 14 55 40" src="https://github.com/OpenNeptune3D/OpenNept4une/assets/89969229/6d0182b2-a274-4770-9f0e-547c51064f79">
 
 ---
 
