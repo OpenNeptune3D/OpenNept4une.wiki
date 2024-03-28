@@ -16,9 +16,13 @@ These settings are commented out (`#`) in the main body of the `printer.cfg` fil
 ### Keeping your Modified Settings:
  - If you've made changes to the `printer.cfg` file (Not values within `SAVE_CONFIG`) and want these changes to persist through future updates, copy the modified sections into `user_settings.cfg`. Alternatively, you can directly copy the sections you intend to modify from `printer.cfg` into `user_settings.cfg` and apply your changes there.
 
-When you place your custom settings/macros in `user_settings.cfg`, these entries override any matching ones found in `printer.cfg`, eliminating the need to delete or comment out the original entries in `printer.cfg`.
+Note: if adjustments are within section headers with square brackets e.g. `[probe]`, you only have to copy the relevant section header & specific lines you wish to change. If you wish to edit a `gcode_macro` section you must copy the whole macro section over to `user_settings.cfg` and then make your alterations. 
 
-The system is designed so that `user_settings.cfg` is not affected by updates to the printer's configuration, ensuring that your customisations and additions remain intact.
+When you place your custom settings/macros in `user_settings.cfg`, these entries override any matching ones found in `printer.cfg`, eliminating the need to delete or comment out the original entries in `printer.cfg`. The system is designed so that `user_settings.cfg` is not affected by updates to the printer's configuration, ensuring that your customisations and additions remain intact.
+
+The example `user_settings.cfg` below shows various changes a user may want to adjust. Disabling interpolation & stealthChop for X & Y, Increasing the machines `idle timeout` duration, fine-tuning the extruder's rotation distance or removing the beeper tones from print pause and end.
+
+<img width="812" alt="Screenshot 2024-03-28 at 14 44 48" src="https://github.com/OpenNeptune3D/OpenNept4une/assets/89969229/1a9f84ae-807d-4190-a8aa-d35be193d4fb">
 
 ---
 
@@ -28,7 +32,7 @@ The system is designed so that `user_settings.cfg` is not affected by updates to
   3. Choose `Option (1)` to install the latest printer configuration.
   4. You may skip additional config & dtb.
 
-The update process automatically creates a back-up of your existing `printer.cfg` as `backup-printer.cfg.bak` in the same directory, with subsequent backups numbered sequentially. It then integrates your previous `SAVE_CONFIG` settings into the new `printer.cfg` file, ensuring your calibrated data is preserved through the update.
+The update process automatically creates a backup of your existing `printer.cfg` as `backup-printer.cfg.bak` in the same directory, with subsequent backups numbered sequentially. It then integrates your previous `SAVE_CONFIG` settings into the new `printer.cfg` file, ensuring your calibrated data is preserved through the update.
 
 
  
