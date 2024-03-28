@@ -11,10 +11,10 @@ These settings are commented out (`#`) in the main body of the `printer.cfg` fil
 
 ## Making changes to the printer.cfg
 ### Your Custom Macros:
- - Insert any new or personal macros into the `user_settings.cfg` file. This file is specifically intended for your customisations, ensuring they remain separate from the default configuration.
+Insert any new or personal macros into the `user_settings.cfg` file. This file is specifically intended for your customisations, ensuring they remain separate from the default configuration.
 
 ### Keeping your Modified Settings:
- - If you've made changes to the `printer.cfg` file (Not values within `SAVE_CONFIG`) and want these changes to persist through future updates, copy the modified sections into `user_settings.cfg`. Alternatively, you can directly copy the sections you intend to modify from `printer.cfg` into `user_settings.cfg` and apply your changes there.
+If you've made changes to the `printer.cfg` file (Not values within `SAVE_CONFIG`) and want these changes to persist through future updates, copy the modified sections into `user_settings.cfg`. Alternatively, you can directly copy the sections you intend to modify from `printer.cfg` into `user_settings.cfg` and apply your changes there.
 
 Note: if adjustments are within section headers with square brackets e.g. `[probe]`, you only have to copy the relevant section header & specific lines you wish to change. If you wish to edit a `gcode_macro` section you must copy the whole macro section over to `user_settings.cfg` and then make your alterations. 
 
