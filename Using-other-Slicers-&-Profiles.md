@@ -61,7 +61,7 @@ PRINT_START BED_TEMP={material_bed_temperature_layer_0} EXTRUDER_TEMP={material_
 ### Filament start G-code (Slicer Dependant):
 
 #### Orca Slicer: (Credit: Dasky)
-##### **Note** Enable `Advanced` mode in the slicer, then enable Filament Setting Overrides for `retraction length`, `retraction speed`, `deretract length` & `detretract speed`.  
+##### **Note** Enable `Advanced` mode in the slicer, then enable Filament Setting Overrides for `(retraction) Length`, `Retraction speed`, `Extra length on restart` & `Detretraction speed`.  
 
 Within the Filament profile `Advanced` tab, enter the following within `Filament Start G-code`
 ```
@@ -71,9 +71,9 @@ SET_PRESSURE_ADVANCE ADVANCE=0.02725 SMOOTH_TIME=0.02
 ```
 
 #### PrusaSlicer: (Credit: Prof. Dr. YoMan)
-##### **Note** Enable `Expert` mode in the slicer, then enable Filament Setting Overrides for `retraction length`, `retraction speed`, `deretract length` & `detretract speed`.  
+##### **Note** Enable `Expert` mode in the slicer, then enable Filament Setting Overrides for `(retraction) Length`, `Retraction speed`, `Extra length on restart` & `Detretraction speed`. 
 
-Within the Filament profile `Advanced` tab, enter the following within `Filament Start G-code`
+Within the Filament profile `Advanced` tab, enter the following within `Custom G-code`
 ```
 SET_RETRACTION RETRACT_LENGTH=[filament_retract_length[current_extruder]] RETRACT_SPEED=[filament_retract_speed[current_extruder]] UNRETRACT_EXTRA_LENGTH=[filament_retract_restart_extra[current_extruder]] UNRETRACT_SPEED=[filament_deretract_speed[current_extruder]]
 SET_PRESSURE_ADVANCE ADVANCE=0.02725 SMOOTH_TIME=0.02
