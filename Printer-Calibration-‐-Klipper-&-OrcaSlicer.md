@@ -49,7 +49,7 @@ Below are pre-configured macros buttons in Fluidd for bed tuning and levelling.
 
 ## More Info on z_offset:
 
-Fluidd will always show `z_offset 0.000 mm` after performing `CALIBRATE_PROBE_Z_OFFSET`. This helps keeping track when making new, small nozzle height changes on the fly whilst printing.  
+Fluidd will always show `z_offset 0.000 mm` after performing `CALIBRATE_PROBE_Z_OFFSET`. This helps keeping track whilst making new, small nozzle height changes on the fly during printing.  
 
 Klipper calculates the `z_offset` value during the paper test / above macro. This value is saved at the end of your `printer.cfg` within the grey `SAVE_CONFIG` section.  
 
