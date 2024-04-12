@@ -1,6 +1,7 @@
 
 ### Table of Contents
 - [Level Tuning Macros](#level-tuning-macros)
+- [More Info on z_offset](#more-info-on-z_offset)
 - [PID Tuning Macros](#pid-tuning-macros)
 - [First Layer Test Print](#first-layer-test-print)
 - [Flow Rate Adjustment](#flow-rate-adjustment)
@@ -38,11 +39,31 @@ Below are pre-configured macros buttons in Fluidd for bed tuning and levelling.
 
 - **Calibrate Probe Z Offset:** `CALIBRATE_PROBE_Z_OFFSET`  
   Perform this test cold, using the paper thickness test.  
-  Once you determine a value, click "Accept" and run a `SAVE_CONFIG` command.  
+  Once you determine a value, click "Accept" and run a `SAVE_CONFIG` command. 
 
 - **Auto Full Bed Level:** `AUTO_FULL_BED_LEVEL`  
   Although not required due to the use of `adaptive meshing` during print start, this macro is useful for assessing the overall bed level.  
   Remember to "Save Config & Restart" afterwards.  
+
+---
+
+## More Info on z_offset:
+
+Fluidd will always show `z_offset 0.000 mm` after performing `CALIBRATE_PROBE_Z_OFFSET`. This helps keeping track when making new, small nozzle height changes on the fly whilst printing.  
+
+Klipper calculates the `z_offset` value during the paper test / above macro. This value is saved at the end of your `printer.cfg` within the grey `SAVE_CONFIG` section.  
+
+**The way Klipper calculates this value:**
+
+`{z_offset} = {z_trigger} - {z_nozzle}`
+
+`z_trigger` (probe trigger height) should be a positive value indicating how far the probe is above the bed when it triggers.
+
+`z_nozzle` (nozzle paper touch height) this should also be a positive value. It shows how far the nozzle is from the bed when it creates friction with the paper.
+
+`z_offset` (the result at the end of your printer.cfg) is the distance Klipper needs to correct in order to compensate for the difference between `probe to bed` and `nozzle to bed` measurements.
+
+The larger your z-offset, the closer the nozzle is moved to the bed.
 
 ---
 
