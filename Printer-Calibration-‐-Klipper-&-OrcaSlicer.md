@@ -33,9 +33,13 @@ Below are pre-configured macros buttons in Fluidd for bed tuning and levelling.
 - **Bed Level Screws Tune:** `BED_LEVEL_SCREWS_TUNE`  
   Adjust bed levelling screws using the bed probe.
   
-  Click `Retry` after each round of adjustments. 
+  Click `Retry` after each round of adjustments.
  
   **Note** for N4Plus & N4Max there are 2x center bed mounting posts. To lower the height of one of these points you can slightly tighten the relevant hex key under the PEI sheet. Ideally, these two posts should be shimmed to be level with each other (to shim these the bed needs disassembling).  
+
+  **Important** ensure the beds ribbon cable (rear) isn't rubbing against / turning any of the bed screws during y-axis moves (common issue). 
+
+  **Crucial** After performing any bed level screws tuning you must run `CALIBRATE_PROBE_Z_OFFSET` afterwards (section immediately below).
 
 - **Calibrate Probe Z Offset:** `CALIBRATE_PROBE_Z_OFFSET`  
   Perform this test cold, using the paper thickness test.  
@@ -64,6 +68,8 @@ Klipper calculates the `z_offset` value during the paper test / above macro. Thi
 `z_offset` (the result at the end of your printer.cfg) is the distance Klipper needs to correct in order to compensate for the difference between `probe to bed` and `nozzle to bed` measurements.
 
 The larger your z-offset, the closer the nozzle is moved to the bed.
+
+**Crucial** If you subsequently re-tune the Bed Level Screws, it will invalidate the your previously calibrated `z_offset`. After making any screw adjustments it will be necessary to run `CALIBRATE_PROBE_Z_OFFSET` again.
 
 ---
 
