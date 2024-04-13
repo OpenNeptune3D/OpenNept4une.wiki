@@ -36,7 +36,9 @@
 
 ### Download and Preparation:
 - Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/OpenNept4une/releases/) suitable for your printer model.
-- Use [**balenaEtcher**](https://etcher.balena.io/) to flash the image onto the eMMC.
+- Use [**balenaEtcher**](https://etcher.balena.io/) to flash the image onto the eMMC.  
+
+**Note** if the eMMC is not detected, ensure the chip is the correct way round in the adapter.
 
 ### Installation:
 - Reinsert the eMMC into the mainboard.
