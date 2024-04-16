@@ -104,11 +104,20 @@
   opennept4une
   ```
 - Select `Option (2)` in the OpenNept4une menu for WiFi. (WiFi credentials with spaces / some special characters may cause failure to authenticate or connect).
+- Select `Edit a Connection`, and press enter.
+- Right arrow to `<Add>`, and press enter.
+- Down arrow to `Wi-Fi`, and press enter.
+- Give the profile a name, like `Home` or `Work`, then skip down to the `SSID` (this is your network name).
+- At Security, choose `WPA & WPA2 Personal`, then add your password. (this security should be correct for most setups)
+- Leave the IPv4 and IPv6 on automatic, and select Ok.
+- Select Back and then Quit.
 - Once connected, consider logging into your WiFi router and enabling a static IP address for your printer on the LAN. This will prevent the IP address from changing over time. (usually within DHCP setting).
 
 ### Install Touchscreen Display Service:
 
 - Select `Option (5)` for touch-screen install
+- Press `y` at the first prompt
+- Check on your touchscreen itself, in Settings > About Machine > UI Version for the version number
 - Ensure your touch-screen is on the latest Elegoo firmware, either `UI v1.2.11` or `UI v1.2.12` [**Download Here**](https://github.com/OpenNeptune3D/display_connector/raw/dev/dev-resources/ui_1.2.11_231012.tft)
 - Reboot your printer with; 
   ```   
