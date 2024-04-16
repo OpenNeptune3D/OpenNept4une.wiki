@@ -183,7 +183,7 @@
 ## Safely Powering Off your Printer
 
 1. Save any config changes within the Fluidd interface to avoid losing them.
-2. To safely Power-off your printer, use the Fluidd interface:  
+2. To safely Power-off your printer, either use the touchscreen to shutdown the host or use the Fluidd interface:  
    Navigate to the top-right menu, select `Host`, then `Shutdown`.  
    Wait until the Green LEDs (visible under the printer) turn off  
    Then you can power off the machine at the mains power switch.  
