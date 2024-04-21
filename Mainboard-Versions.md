@@ -2,7 +2,7 @@
 
 **Identifiable by:** The Mainboard has `ZNP K1 v1.0` printed on the silkscreen. It comes in both black and red PCB coatings.
 
-[![301809177-4c2e17d0-931f-4c99-bf57-885c282b275c](https://github.com/OpenNeptune3D/OpenNept4une/assets/11593618/91236cd1-9e67-415f-951a-4886b500b6f6)](https://github.com/OpenNeptune3D/OpenNept4une/assets/11593618/91236cd1-9e67-415f-951a-4886b500b6f6))
+[![301809177-4c2e17d0-931f-4c99-bf57-885c282b275c](https://github.com/OpenNeptune3D/OpenNept4une/assets/11593618/91236cd1-9e67-415f-951a-4886b500b6f6)](https://github.com/OpenNeptune3D/OpenNept4une/assets/11593618/91236cd1-9e67-415f-951a-4886b500b6f6)
 
 ### ADXL Port
 This board has headers for an ADXL sensor in the lower left corner next to the screen connector. It is labeled `ADXL345`
@@ -23,4 +23,4 @@ This board has headers for an ADXL sensor in the lower left corner next to the s
 
 **Identifiable by:** The Mainboard has `ZNP K1 v2.0` printed on the silkscreen.
 
-[![301809172-7906a7af-3331-43d1-bfda-a4c58e29d873](https://github.com/OpenNeptune3D/OpenNept4une/assets/11593618/f61d434f-2fef-40ea-a3e3-f136e7b723b8)](https://github.com/OpenNeptune3D/OpenNept4une/assets/11593618/f61d434f-2fef-40ea-a3e3-f136e7b723b8))
+[![301809172-7906a7af-3331-43d1-bfda-a4c58e29d873](https://github.com/OpenNeptune3D/OpenNept4une/assets/11593618/f61d434f-2fef-40ea-a3e3-f136e7b723b8)](https://github.com/OpenNeptune3D/OpenNept4une/assets/11593618/f61d434f-2fef-40ea-a3e3-f136e7b723b8)
