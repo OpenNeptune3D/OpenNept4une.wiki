@@ -13,7 +13,7 @@
 - [Flashing / Updating Klipper MCUs](#flashing--updating-klipper-mcus)
 - [Post-Installation Setup](#post-installation-setup)
 - [Importing OrcaSlicer Profiles](#importing-orcaslicer-profiles)
-- [Klipper & OrcaSlicer Printer Calibration](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Printer-Calibration-%E2%80%90-Klipper-&-OrcaSlicer)
+- [Printer Calibration & Levelling](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Printer-Calibration-%E2%80%90-Klipper-&-OrcaSlicer)
 - [Safely Powering Off your Printer](#safely-powering-off-your-printer)
 - [Keeping your Printer Updated](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Keeping-your-Printer-Updated)
 - [Recovery - Back to Factory](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Reverting-back-to-Original-Elegoo-Firmware-&-Software)
@@ -183,7 +183,7 @@
 
 ---
 
-## Klipper & OrcaSlicer Printer Calibration
+## Printer Calibration & Levelling
 
 [**Here**](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Printer-Calibration-%E2%80%90-Klipper-&-OrcaSlicer)
 
