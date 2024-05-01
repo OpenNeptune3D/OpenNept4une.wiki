@@ -9,8 +9,9 @@
 - [Setting Z-Hop in the Slicer](#setting-z-Hop-in-the-slicer)
 - [Pressure Advance](#pressure-advance)
 - [Input Shaping](#input-shaping)
-- [Adaptive Meshing](#adaptive-bed-meshing-print-start)
 - [Axis Twist Compensation Macro](#axis-twist-compensation-macro)
+- [Adaptive Meshing](#adaptive-bed-meshing-print-start)
+- [Plus & Max heat-soak](#Plus--Max-heat-soak)
 - [Saving Changes & Rebooting](#saving-changes--rebooting)
 
 ---
@@ -197,6 +198,21 @@ By default, Klipper adaptive bed meshing is enabled at the start of each print. 
 - The options are `adaptive`, `full` & `default` (`full` performs a complete mesh for each print, and `default` simply loads the saved bed mesh from your printer.cfg)
 
 Remark: Do not enable KAMP adaptive mesh.
+
+---
+
+## Plus & Max heat-soak:
+
+To improve the performance of Plus or Max printers, it's recommended to preheat the bed. The default setting has this disabled, although you can enable it by making the following adjustments in the slicer settings;
+- In OrcaSlicer, click the `edit` icon located between the `Printer` select dropdown and the `WiFi` symbol (top left corner of the interface).
+- Ensure the `Advanced` toggle is enabled (top right of new dialogue box)
+- Click the `Machine G-Code` tab
+- You can now add (above the existing code) or un-comment the following lines within the `Machine Start G-code` section.
+  ```
+  SET_BED_TEMPERATURE TARGET=[hot_plate_temp_initial_layer]
+  G4 P{30 * 60000}
+  ```
+- To change the duration of the build-plate heat-soak change the first value after `P{`. By default, this is 30 minutes.
 
 ---
 
