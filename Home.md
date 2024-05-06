@@ -118,11 +118,19 @@
 - Select `Option (5)` for touch-screen install
 - Press `y` at the first prompt
 - Check on your touchscreen itself, in Settings > About Machine > UI Version for the version number
-- Ensure your touch-screen is on the latest Elegoo firmware, either `UI v1.2.11` or `UI v1.2.12` [**Download Here**](https://github.com/OpenNeptune3D/display_connector/raw/dev/dev-resources/ui_1.2.11_231012.tft)
+- Ensure your touch-screen is on the latest Elegoo firmware, either `UI v1.2.11` or `UI v1.2.12` (if not see instructions below)
 - Reboot your printer with; 
   ```   
   sudo reboot
   ```
+**Updating touchscreen UI version (if version < `UI v1.2.11`)** 
+- [***Download Here***](https://github.com/OpenNeptune3D/display_connector/raw/dev/dev-resources/ui_1.2.11_231012.tft)
+- Place the downloaded file on a fat32 formatted microSD
+- Safely shutdown & power-off your printer
+- Remove the 4 screws from the back of the touchscreen
+- Insert the microSD into the touchscreens internal microSD slot
+- Power on your 3D printer & the touchscreen should display the upgrade process
+- Once complete, remove the microSD from the touchscreen & restart the printer
 
 ### Timezone Configuration:
 - Set the correct timezone through **Armbian configuration**:  
