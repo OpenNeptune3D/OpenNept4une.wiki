@@ -40,14 +40,14 @@
 **Neptune 4 or Neptune 4 Pro**
 
 If you have mainboard V1.0:   
-`Neptune4+Pro-v0.1.5-ZNP-K1-V1.0.img.xz`
+`Neptune4+Pro-v0.1.*-ZNP-K1-V1.0.img.xz`
 
 If you have mainboard V1.1:    
-`Neptune4+Pro-v0.1.5-ZNP-K1-V1.1.img.xz`  
+`Neptune4+Pro-v0.1.*-ZNP-K1-V1.1.img.xz`  
 
 **Neptune 4 Plus or Neptune 4 Max**       
 
-`Neptune4-Plus+Max-v0.1.5-ZNP-K1-Vx.x.img.xz`    
+`Neptune4-Plus+Max-v0.1.*-ZNP-K1-V2.0.img.xz`    
   
 - Use [**balenaEtcher**](https://etcher.balena.io/) to flash the image onto the eMMC.  
 
