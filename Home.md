@@ -35,11 +35,20 @@
 ## Flashing OpenNept4une
 
 ### Download and Preparation:
-- Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/OpenNept4une/releases/) suitable for your ***printer model*** & ***mainboard version***.  
+- Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/OpenNept4une/releases/) that matches your printer's specifications. Select the correct file based on your printer model and mainboard version:
 
-   [**Neptune 4 & Neptune 4 Pro share a v1.0 or v1.1 mainboard image file**] 
- 
-   [**Neptune 4 Plus & Neptune 4 Max share one vx.x (2.0) image**]  
+**Neptune 4 or Neptune 4 Pro**
+
+If you have mainboard V1.0:   
+`Neptune4+Pro-v0.1.5-ZNP-K1-V1.0.img.xz`
+
+If you have mainboard V1.1:    
+`Neptune4+Pro-v0.1.5-ZNP-K1-V1.1.img.xz`  
+
+**Neptune 4 Plus or Neptune 4 Max**       
+
+`Neptune4-Plus+Max-v0.1.5-ZNP-K1-Vx.x.img.xz`    
+  
 - Use [**balenaEtcher**](https://etcher.balena.io/) to flash the image onto the eMMC.  
 
 **Note** if the eMMC is not detected, ensure the chip is the correct way round in the adapter.
