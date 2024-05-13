@@ -28,43 +28,92 @@
 - For **N4 or N4Pro** users **ONLY**, determine your [**Stepper & PCB Version**](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Stepper-Motor-Versions-(N4--&-N4-Pro)).  
 - If your printer lacks an externally accessible microSD slot (located on the front I/O to the left of the USB-C port)    
   follow these instructions: [**Hidden microSD Access**](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Hidden-microSD-Slot-Access). The microSD is needed for updating the `Klipper MCU firmware`.
-- Connect the printer via **Ethernet** to your router / LAN switch (not directly to a PC).
 
 ---
 
 ## Flashing OpenNept4une
 
 ### Download and Preparation:
-- Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/OpenNept4une/releases/) that matches your printer's specifications. Select the correct file based on your printer model and mainboard version:
+Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/OpenNept4une/releases/) that matches your printer's specifications. Select the correct file based on your printer model and mainboard version:
 
-**Neptune 4 or Neptune 4 Pro**
+#### - Neptune 4 or Neptune 4 Pro
 
-If you have mainboard V1.0:   
-`Neptune4+Pro-v0.1.*-ZNP-K1-V1.0.img.xz`
+  - If you have mainboard V1.0:   
+    `Neptune4+Pro-v0.1.*-ZNP-K1-V1.0.img.xz`
 
-If you have mainboard V1.1:    
-`Neptune4+Pro-v0.1.*-ZNP-K1-V1.1.img.xz`  
+  - If you have mainboard V1.1:    
+    `Neptune4+Pro-v0.1.*-ZNP-K1-V1.1.img.xz`  
 
-**Neptune 4 Plus or Neptune 4 Max**       
+#### - Neptune 4 Plus or Neptune 4 Max    
 
-`Neptune4-Plus+Max-v0.1.*-ZNP-K1-V2.0.img.xz`    
+  - `Neptune4-Plus+Max-v0.1.*-ZNP-K1-V2.0.img.xz`    
   
-- Use [**balenaEtcher**](https://etcher.balena.io/) to flash the image onto the eMMC.  
+Use [**balenaEtcher**](https://etcher.balena.io/) to flash the image onto the eMMC.  
 
-**Note** if the eMMC is not detected, ensure the chip is the correct way round in the adapter.
+**Note** If the eMMC is not detected, ensure the chip is the correct way round in the adapter.
 
 ### Installation:
 - Reinsert the eMMC into the mainboard.
 - If your printer now features an externally accessible microSD slot, reattach the access panel to the printer (Important for cooling).
-- Determine the new IP of your printer (two options below):  
+- Power on the printer 
+- Access your printer's terminal console (via SSH or Serial)
+
+#### - SSH (Requires Ethernet Connection to a router/network switch);
+
+1) Connect the printer via **Ethernet** to your router / LAN switch (**NOT** directly to a PC)
+
+2) Determine the new IP of your printer (two options below):  
   a. Use your router's web interface > DHCP lease table.  
   b. Or use [**AngryIP**](https://angryip.org/download/) (`Settings Cog` > `Ports` > Clear `port selection` entries, type `7125`, `Ok`, then `Start`)
-- Power on the printer and connect via SSH using: `ssh mks@YOUR-PRINTERS-IP`. Password: `makerbase`.
-- If your eMMC is a different size than the image expand your partition to take advantage of additional space.  `sudo systemctl start armbian-resize-filesystem` Some sources suggest this is automatic others do not.
+
+3) Connect via SSH using: `ssh mks@YOUR-PRINTERS-IP`. Password: `makerbase`.
+
+#### - Serial (If ethernet access isn't available);
+
+1) Connect your computer to the printer's USB-C port (`1500000 Baud` Serial terminal).   
+  a. `Windows` users can use [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).  
+  b. `Linux` users can use `screen` for terminal access (linux commands below).   
+     ```
+     lsusb
+     ```
+     Find the relevant ttyACM / ttyUSB device then paste yours into the command below.  
+     ```
+     screen /dev/tty* 1500000
+     ```
+     To exit screen, press `Ctrl + A` followed by `K`, then confirm with `Y`.  
+
+2) Once connected login using: User: `mks`. Password: `makerbase`. 
+
+### Configure WiFi: 
+- To configure WiFi run the following command.
+  ```
+  sudo nmtui
+  ```
+- Select `Edit a Connection`, and press enter.
+- Right arrow to `<Add>`, and press enter.
+- Down arrow to `Wi-Fi`, and press enter.
+- Give the profile a name, like `Home` or `Work`, then skip down to the `SSID` (this is your network name).
+- At Security, choose `WPA & WPA2 Personal`, then add your password. (this security should be correct for most setups)
+- Leave the IPv4 and IPv6 on automatic, and select `Ok`.
+- Select `Back` and then `Quit`.
+- Once connected, consider logging into your WiFi router and enabling a `static IP` address for your printer. This will prevent the IP address from changing over time. (usually within DHCP settings). 
 
 ---
 
 ## Initial Configurations & Updates
+
+### Timezone Configuration:
+- Set the correct timezone through **Armbian configuration**:  
+  ```
+  sudo armbian-config
+  ``` 
+- Navigate to `Personal` > `Timezone` to set your zone.
+- Exit the menu then reboot your printer with; 
+  ```   
+  sudo reboot
+  ```
+
+### Update pre-loaded plugins
 - Execute the **Kiauh script** (you may have to run the command again after it updates itself):  
   ```
   ~/kiauh/kiauh.sh
@@ -85,7 +134,7 @@ If you have mainboard V1.1:
 ---
 
 ## Flashing / Updating **Klipper MCUs**  
-- After the reboot run  
+- After the reboot run the command 
   ```
   opennept4une
   ```  
@@ -111,23 +160,12 @@ If you have mainboard V1.1:
 
 ## Post-Installation Setup
 
-### Configure WiFi: 
-- To configure WiFi / to install the touch-screen service, re-run;  
-  ```
-  opennept4une
-  ```
-- Select `Option (2)` in the OpenNept4une menu for WiFi. (WiFi credentials with spaces / some special characters may cause failure to authenticate or connect).
-- Select `Edit a Connection`, and press enter.
-- Right arrow to `<Add>`, and press enter.
-- Down arrow to `Wi-Fi`, and press enter.
-- Give the profile a name, like `Home` or `Work`, then skip down to the `SSID` (this is your network name).
-- At Security, choose `WPA & WPA2 Personal`, then add your password. (this security should be correct for most setups)
-- Leave the IPv4 and IPv6 on automatic, and select Ok.
-- Select Back and then Quit.
-- Once connected, consider logging into your WiFi router and enabling a static IP address for your printer on the LAN. This will prevent the IP address from changing over time. (usually within DHCP setting).
-
 ### Install Touchscreen Display Service:
 
+- run the command 
+  ```
+   opennept4une
+   ```
 - Select `Option (5)` for touch-screen install
 - Press `y` at the first prompt
 - Check on your touchscreen itself, in Settings > About Machine > UI Version for the version number
@@ -145,17 +183,6 @@ If you have mainboard V1.1:
 - Power on your 3D printer & the touchscreen should display the upgrade process
 - Once complete, remove the microSD from the touchscreen & restart the printer
 
-### Timezone Configuration:
-- Set the correct timezone through **Armbian configuration**:  
-  ```
-  sudo armbian-config
-  ``` 
-- Navigate to `Personal` > `Timezone` to set your zone.
-- Exit the menu then reboot your printer with; 
-  ```   
-  sudo reboot
-  ```
-
 ### Webcam Configuration:
 - If you have a USB webcam connected, auto-configure with the following:  
   ```
@@ -164,6 +191,14 @@ If you have mainboard V1.1:
 - Select `6) * Advanced Options Menu *`
 - Then `2) Webcam Auto-Config (Crowsnest)`
 - Note: fluidd might need to be refreshed in the browser
+
+### Resizing filesystem (for `32GB` eMMC upgrade **ONLY**)
+- Run the following command:  
+  ```
+  opennept4une
+  ``` 
+- Select `6) * Advanced Options Menu *`
+- Then `3) Resize Active Armbian Partition - for eMMC > 8GB`
 
 ### Using Mainsail:
 - `fluidd` is the default web interface for this project, accessible at http://your_printer_ip/
