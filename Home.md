@@ -89,7 +89,7 @@ Use [**balenaEtcher**](https://etcher.balena.io/) to flash the image onto the eM
   ```
   sudo nmtui
   ```
-- Select `Edit a Connection`, and press enter.
+- Select `Activate a Connection`, and press enter.
 - Right arrow to `<Add>`, and press enter.
 - Down arrow to `Wi-Fi`, and press enter.
 - Give the profile a name, like `Home` or `Work`, then skip down to the `SSID` (this is your network name).
