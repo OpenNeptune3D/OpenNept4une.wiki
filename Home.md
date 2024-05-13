@@ -71,8 +71,7 @@ Use [**balenaEtcher**](https://etcher.balena.io/) to flash the image onto the eM
 #### - Serial (If ethernet access isn't available);
 
 1) Connect your computer to the printer's USB-C port (`1500000 Baud` Serial terminal).   
-  a. `Windows` users can use [**PuTTY**](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html).  
-     Here is a useful quick connection [**Guide**](https://pbxbook.com/voip/sputty.html)  
+  a. `Windows` users can use [**PuTTY**](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html). Here is a useful quick connection [**Guide**](https://pbxbook.com/voip/sputty.html).  
   b. `Linux` users can use `screen` for terminal access (linux commands below).   
      ```
      lsusb
