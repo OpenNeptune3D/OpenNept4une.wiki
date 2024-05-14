@@ -195,9 +195,16 @@ By default, Klipper adaptive bed meshing is enabled at the start of each print. 
 - Ensure the `Advanced` toggle is enabled (top right of new dialogue box)
 - Click the `Machine G-Code` tab
 - You can now edit the entry `BED_MESH=` within the `Machine Start G-code` section
-- The options are `adaptive`, `full` & `any user saved mesh name` (`full` performs a complete mesh for each print, and `any user saved mesh name` simply loads a saved bed mesh of the same name from your printer.cfg, this is typically called `default` unless saved otherwise.)
 
-Remark: Do not enable KAMP adaptive mesh (we use Klipper's adaptive meshing instead).
+- There are three options for bed mesh configurations:
+
+  1) `Adaptive`: Adjusts the mesh dynamically.
+
+  2) `Full`: Creates a complete mesh for each print.
+
+  3) `User Saved Mesh Name`: Loads a saved bed mesh from your `printer.cfg` file. By default, this is usually called `default` unless you have saved it with a different name.
+
+Choose the appropriate option based on your needs.
 
 ---
 
