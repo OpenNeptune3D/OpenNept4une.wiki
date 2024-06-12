@@ -53,7 +53,7 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
 **- Linux:**  
   - Use [**balenaEtcher**](https://etcher.balena.io/) or **dd** with;
   ```
-  xz -d -T0 file.img.xz | sudo dd of=/dev/sdX bs=4M status=progress && sync
+  xz -dc -T0 file.img.xz | sudo dd of=/dev/sdX bs=4M status=progress && sync
   ```
 
 **- MacOS:**  
