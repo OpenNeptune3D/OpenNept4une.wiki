@@ -47,8 +47,20 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
 #### - Neptune 4 Plus or Neptune 4 Max    
 
   - `Neptune4-Plus+Max-v0.1.*-ZNP-K1-V2.0.img.xz`    
-  
-Use [**balenaEtcher**](https://etcher.balena.io/) to flash the image onto the eMMC.  
+
+### Flash the image to the eMMC:  
+
+**- Linux:**  
+  - Use [**balenaEtcher**](https://etcher.balena.io/) or **dd** with;
+  ```
+  xz -d -T0 file.img.xz | sudo dd of=/dev/sdX bs=4M status=progress && sync
+  ```
+
+**- MacOS:**  
+  - Use [**balenaEtcher**](https://etcher.balena.io/)  
+
+**- Windows:**  
+  - Use [**7z**](https://www.7-zip.org/download.html) to extract then [**Rufus**](https://github.com/pbatard/rufus/releases/) to flash   
 
 **Note** If the eMMC is not detected, ensure the chip is the correct way round in the adapter.
 
