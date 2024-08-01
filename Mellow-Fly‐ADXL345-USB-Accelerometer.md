@@ -6,8 +6,15 @@ If you have purchased an external Mellow Fly-ADXL345 USB-C Accelerometer this gu
 
 **Make sure you connect the `Mellow Fly-ADXL345` to the Front `USB A` port of the printer via a `USB-A to USB-C Cable`**
 
-At the top of your `printer.cfg` you will need to uncomment **(remove # before)** this line `[include adxl.cfg]` .  
-Toward the end of the `printer.cfg` comment out **(add # before)** each line within the entire `SPI Accelerometer Configuration` section.  
+At the top of your `printer.cfg` you will need to uncomment **(remove # before)** this line `[include adxl.cfg]`.  
+Toward the end of the `printer.cfg` comment out **(add # before)** the following lines within the `SPI Accelerometer Configuration` section.  
+
+Like so;
+```
+#[adxl345]
+#cs_pin: rpi:None
+#spi_bus: spidev0.2
+```  
 
 Next, find your unique MellowFly `<serial:>` device string with the following command;
 ```
