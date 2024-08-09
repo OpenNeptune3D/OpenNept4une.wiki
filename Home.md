@@ -211,6 +211,10 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
 <img width="482" alt="Screenshot 2024-07-29 at 15 43 17" src="https://github.com/user-attachments/assets/6b999a92-41cb-43e5-ac7a-e0891101b37a">
 
 - Note: fluidd might need to be refreshed in the browser
+- For making any manual webcam configuration changes use;
+  ```
+  sudo nano /etc/systemd/system/camera-streamer.service
+  ```
 
 ### Resizing filesystem (for `32GB` eMMC upgrade **ONLY**)
 - Run the following command:  
