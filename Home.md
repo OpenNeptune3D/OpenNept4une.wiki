@@ -207,6 +207,9 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
   ``` 
 - Select `7) * Advanced Options Menu *`
 - Then `2) Webcam Auto-Config (camera-streamer)`
+- In fluidd navigate to `Settings > Camera > USB` enter the below configuration with your *OWN* printer's IP address in the URLs (before `:8080`)
+<img width="482" alt="Screenshot 2024-07-29 at 15 43 17" src="https://github.com/user-attachments/assets/6b999a92-41cb-43e5-ac7a-e0891101b37a">
+
 - Note: fluidd might need to be refreshed in the browser
 
 ### Resizing filesystem (for `32GB` eMMC upgrade **ONLY**)
