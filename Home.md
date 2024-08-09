@@ -141,7 +141,12 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
   ```
   ~/OpenNept4une/OpenNept4une.sh
   ```
-  Select `Option (1)` to install the latest printer configurations and accept updates to other configurations as prompted, accept the reboot prompt. 
+- Select `Option (1)` (Install/Update OpenNept4une printer.cfg)  
+- Select `Option (2)` (Install/Update KAMP/Moonraker/fluiddGUI confs) then select `Option 1) All`
+- Quit `opennept4une` and run;
+  ```
+  sudo reboot
+  ```
 
 ---
 
@@ -150,7 +155,7 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
   ```
   opennept4une
   ```  
-- Select Menu Option `4) Update MCU & Virtual MCU Firmware` to update MCUs
+- Select Menu Option `4) Update MCU & Virtual MCU Firmware` to update MCUs 
 - Select Option 4 `ALL` 
 - The STM32 (main) MCU firmware `.bin` files will be generated first
 - Visit: `http://your_printer_ip/#/configure`
@@ -200,8 +205,8 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
   ```
   opennept4une
   ``` 
-- Select `6) * Advanced Options Menu *`
-- Then `2) Webcam Auto-Config (Crowsnest)`
+- Select `7) * Advanced Options Menu *`
+- Then `2) Webcam Auto-Config (camera-streamer)`
 - Note: fluidd might need to be refreshed in the browser
 
 ### Resizing filesystem (for `32GB` eMMC upgrade **ONLY**)
@@ -209,7 +214,7 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
   ```
   opennept4une
   ``` 
-- Select `6) * Advanced Options Menu *`
+- Select `7) * Advanced Options Menu *`
 - Then `3) Resize Active Armbian Partition - for eMMC > 8GB`
 
 ### Using Mainsail:
