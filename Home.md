@@ -183,7 +183,7 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
   ```
    opennept4une
    ```
-- Select `Option (5)` for touch-screen install
+- Select `5) Install/Update Touch-Screen Service (BETA)`
 - Press `y` at the first prompt
 - Check on your touchscreen itself, in Settings > About Machine > UI Version for the version number
 - Ensure your touch-screen is on the latest Elegoo firmware, either `UI v1.2.11` or `UI v1.2.12` (if not see instructions below)
