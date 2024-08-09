@@ -33,8 +33,8 @@ The example `user_settings.cfg` below show how one would make some specific chan
 ## How to Update your OpenNept4une printer.cfg
   1. Access your printer via `SSH`.
   2. Execute the `opennept4une` command.
-  3. Choose `Option (1)` to install the latest printer configuration.
-  4. You may skip additional config & dtb.
+  3. Choose `1) Install/Update OpenNept4une printer.cfg` to install the latest printer configuration.
+  4. You may diff your current config with the latest before upgrading.
 
 The update process automatically creates a backup of your existing `printer.cfg` as `backup-printer.cfg.bak` in the same directory, with subsequent backups numbered sequentially. It then integrates your previous `SAVE_CONFIG` settings into the new `printer.cfg` file, ensuring your calibrated data is preserved through the update.
 
