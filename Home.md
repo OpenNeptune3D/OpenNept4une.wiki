@@ -206,14 +206,15 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
   opennept4une
   ``` 
 - Select `7) * Advanced Options Menu *`
-- Then `2) Webcam Auto-Config (camera-streamer)`
-- In fluidd navigate to `Settings > Camera > USB` enter the below configuration with your *OWN* printer's IP address in the URLs (before `:8080`)
-<img width="482" alt="Screenshot 2024-07-29 at 15 43 17" src="https://github.com/user-attachments/assets/6b999a92-41cb-43e5-ac7a-e0891101b37a">
+- Then `2) Webcam Auto-Config (mjpg-streamer)`
+- In fluidd navigate to `Settings > Camera > USB` and enter the below configuration with your *OWN* printer's IP address in the URLs (before `:8080`)
+<img width="480" alt="Screenshot 2024-08-27 at 16 41 59" src="https://github.com/user-attachments/assets/28167f3d-7fcc-4505-8f1d-71db059c34a4">
+
 
 - Note: fluidd might need to be refreshed in the browser
 - For making any manual webcam configuration changes use;
   ```
-  sudo nano /etc/systemd/system/camera-streamer.service
+  sudo nano /etc/systemd/system/mjpg-streamer.service
   ```
 
 ### Resizing filesystem (for `32GB` eMMC upgrade **ONLY**)
