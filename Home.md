@@ -68,6 +68,7 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
 - Reinsert the eMMC into the mainboard.
 - If your printer now features an externally accessible microSD slot, reattach the access panel to the printer (Important for cooling).
 - Power on the printer 
+- **NOTE**: Your touchscreen will continue to hang on loading, **this is normal** please continue with the installation.
 - Access your printer's terminal console (via SSH or Serial)
 
 #### - SSH (Requires Ethernet Connection to a router/network switch);
@@ -186,13 +187,13 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
 - Select `5) Install/Update Touch-Screen Service (BETA)`
 - Press `y` at the first prompt
 - Check on your touchscreen itself, in Settings > About Machine > UI Version for the version number
-- Ensure your touch-screen is on the latest Elegoo firmware, either `UI v1.2.11` or `UI v1.2.12` (if not see instructions below)
+- Ensure your touch-screen is on the latest Elegoo firmware, ideally ≥ `UI v1.2.14`(if not see instructions below)
 - Reboot your printer with; 
   ```   
   sudo reboot
   ```
-**Updating touchscreen UI version (if version < `UI v1.2.11`)** 
-- [***Download Here***](https://github.com/OpenNeptune3D/display_connector/raw/dev/dev-resources/ui_1.2.11_231012.tft)
+**Updating touchscreen UI version (if version < `UI v1.2.14`)** 
+- [***Download Here***](https://github.com/OpenNeptune3D/display_connector/raw/dev/dev-resources/UI_1.2.14_240705.tft)
 - Place the downloaded file on a fat32 formatted microSD
 - Safely shutdown & power-off your printer
 - Remove the 4 screws from the back of the touchscreen
