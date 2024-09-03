@@ -134,7 +134,7 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
 - Select menu `Option 2`, update all programs. It will take a while to check for updates on the first boot. 
 - Type (`a`) for `[Update all]` when prompted by `####### Perform action:`, then exit kiauh once complete.
 
-### Update **OpenNept4une Installer** & `printer.cfg`
+### Update **OpenNept4une Installer** & printer.cfg
 - Copy and paste the following command into the terminal
   ``` 
   cd ~/OpenNept4une/ && git remote set-url origin https://github.com/OpenNeptune3D/OpenNept4une.git && git fetch --all && git reset --hard origin/main && git clean -fd
@@ -144,12 +144,7 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
   ~/OpenNept4une/OpenNept4une.sh
   ```
 - Select `Option (1)` (Install/Update OpenNept4une `printer.cfg`)  
-  **The first run will ask you to configure your printer model**  
-  re-run after with the command below;
-  ```
-  opennept4une
-  ```
-- Select `Option (1)`(Install/Update OpenNept4une `printer.cfg`) again
+  **The first run will ask you to select your printer model** it then installs the relevant `printer.cfg`  
 - Select `Option (2)` (Install/Update KAMP/Moonraker/fluiddGUI confs) then select `Option 1) All`
 - Quit `opennept4une` and run;
   ```
