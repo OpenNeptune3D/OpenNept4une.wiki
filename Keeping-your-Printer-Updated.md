@@ -9,7 +9,7 @@ This page provides instructions on how to update OpenNept4une, 3rd-party modules
 ---
 
 ## Updating System / OS Packages
-  1. Access your printer via `SSH`
+  1. Access your printer via `SSH` (`ssh mks@<your printer ip>` password `makerbase`)
   2. Execute the following command 
 ```
 sudo apt update && sudo apt upgrade -y 
