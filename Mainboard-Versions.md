@@ -4,6 +4,9 @@
 
 [![301809177-4c2e17d0-931f-4c99-bf57-885c282b275c](https://github.com/OpenNeptune3D/OpenNept4une/assets/11593618/91236cd1-9e67-415f-951a-4886b500b6f6)](https://github.com/OpenNeptune3D/OpenNept4une/assets/11593618/91236cd1-9e67-415f-951a-4886b500b6f6)
 
+[Pin info and names:](https://github.com/OpenNeptune3D/OpenNept4une/blob/7548ad5f827aee2ce5bc74003e83e5fdf03e0a32/pictures/ZNP_K1_v1.0.001_PIN.pdf)
+![https://github.com/OpenNeptune3D/OpenNept4une/blob/7548ad5f827aee2ce5bc74003e83e5fdf03e0a32/pictures/ZNP_K1_v1.0.001_PIN.pdf](https://github.com/OpenNeptune3D/OpenNept4une/blob/7548ad5f827aee2ce5bc74003e83e5fdf03e0a32/pictures/ZNP_K1_v1.0.001_PIN.png)
+
 ### ADXL Port
 This board has headers for an ADXL sensor in the lower left corner next to the screen connector. It is labeled `ADXL345`
 
