@@ -5,18 +5,33 @@ This procedure is **experimental and potentially dangerous**. If an error occurs
 
 ---
 
-### 1. Image File Preparation:
+## Image File Preparation:
    Download the firmware image file.  
    Extract the image using the following command:  
-**- Linux:**  
+* **Linux:** 
 
+    ````
     xz -dc -T0 file.img.xz
+    ````
 
-**- Windows:**  
-  - Use [**7z**](https://www.7-zip.org/download.html)
+* **Windows:** Use [**7z**](https://www.7-zip.org/download.html)
 
 
 Сopy the extracted image file onto USB flash drive.
+
+## Connect via serial
+
+### Connect your computer to the printer's USB-C port (`1500000 Baud` Serial terminal).   
+  * `Windows` users can use [**PuTTY**](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html). Here is a useful quick connection [**Guide**](https://pbxbook.com/voip/sputty.html).  
+  * `Linux` users can use `screen` for terminal access (linux commands below).   
+     ```
+     ls /dev/tty*
+     ```
+     Find the relevant ttyACM / ttyUSB device then paste yours into the command below.  
+     ```
+     screen /dev/tty* 1500000
+     ```
+     To exit screen, press `Ctrl + A` followed by `K`, then confirm with `Y`.  
 
 ## Flashing the System
 ### Step 1: Insert the prepared USB flash drive into the printer's USB port.
