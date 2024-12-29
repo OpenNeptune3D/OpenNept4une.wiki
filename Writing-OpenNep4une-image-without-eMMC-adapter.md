@@ -42,8 +42,11 @@ This procedure is **experimental and potentially dangerous**. If an error occurs
 
 Identify:
 
-* The USB flash drive partition (usually something like /dev/sda1).
-* The eMMC device of the system (typically /dev/mmcblk0). This device should have two partitions: /boot and /.
+* The USB flash drive partition, usually something like /dev/sda(0-9).
+* The eMMC device of the system, typically /dev/mmcblk(0-9). This device should have two partitions: /boot and /.
+
+
+**Hereinafter, I will use partition and device indices that were relevant to my setup, you will need to replace them with your own values.**
 
 ### Step 3: Create a temporary directory and mount the USB flash drive:
 
