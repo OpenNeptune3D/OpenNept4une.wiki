@@ -32,7 +32,7 @@ M600
 ;Filament type = [filament_type]
 ;Filament name = [filament_vendor] 
 ;Filament weight = [filament_density]
-PRINT_START BED_TEMP=[hot_plate_temp_initial_layer] EXTRUDER_TEMP=[nozzle_temperature_initial_layer] AREA_START={first_layer_print_min[0]},{first_layer_print_min[1]} AREA_END={first_layer_print_max[0]},{first_layer_print_max[1]} BED_MESH=adaptive
+PRINT_START BED_HEAT_SOAK_MINUTES=0 BED_TEMP=[hot_plate_temp_initial_layer] EXTRUDER_TEMP=[nozzle_temperature_initial_layer] AREA_START={first_layer_print_min[0]},{first_layer_print_min[1]} AREA_END={first_layer_print_max[0]},{first_layer_print_max[1]} BED_MESH=adaptive
 ```
 
 #### PrusaSlicer
@@ -42,7 +42,7 @@ PRINT_START BED_TEMP=[hot_plate_temp_initial_layer] EXTRUDER_TEMP=[nozzle_temper
 ;Filament type = [filament_type]
 ;Filament name = [filament_vendor]
 ;Filament weight = [filament_density]
-PRINT_START BED_TEMP=[first_layer_bed_temperature] EXTRUDER_TEMP=[first_layer_temperature] AREA_START={first_layer_print_min[0]},{first_layer_print_min[1]} AREA_END={first_layer_print_max[0]},{first_layer_print_max[1]} BED_MESH=adaptive
+PRINT_START BED_HEAT_SOAK_MINUTES=0 BED_TEMP=[first_layer_bed_temperature] EXTRUDER_TEMP=[first_layer_temperature] AREA_START={first_layer_print_min[0]},{first_layer_print_min[1]} AREA_END={first_layer_print_max[0]},{first_layer_print_max[1]} BED_MESH=adaptive
 ```
 
 #### Cura (N4Pro - Zoned Bed Heating wont work)
@@ -53,7 +53,7 @@ M140 S0
 ;Filament type = {material_type}
 ;Filament name = {material_brand}
 ;Filament weight = {material_density}
-PRINT_START BED_TEMP={material_bed_temperature_layer_0} EXTRUDER_TEMP={material_print_temperature_layer_0} BED_MESH=adaptive
+PRINT_START BED_HEAT_SOAK_MINUTES=0 BED_TEMP={material_bed_temperature_layer_0} EXTRUDER_TEMP={material_print_temperature_layer_0} BED_MESH=adaptive
 ```
 
 ---
