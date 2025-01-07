@@ -214,11 +214,17 @@ To improve the performance of Plus or Max printers, it's recommended to preheat 
 - In OrcaSlicer, click the `edit` icon located between the `Printer` select dropdown and the `WiFi` symbol (top left corner of the interface).
 - Ensure the `Advanced` toggle is enabled (top right of new dialogue box)
 - Click the `Machine G-Code` tab
-- You can now add or edit the following code at the end of `Machine Start G-code` section (**Note**: don't put the code on a new line when adding).
-  ```
-  BED_HEAT_SOAK_MINUTES=0
-  ```
-- To change the duration of the build-plate heat-soak change the value from 0 to the desired delay (in minutes).
+- You can now add or edit the following code within `Machine Start G-code` section (**Note**: copy the config below to ensure propper formatting).
+
+```
+;Nozzle diameter = [nozzle_diameter]
+;Filament type = [filament_type]
+;Filament name = [filament_vendor] 
+;Filament weight = [filament_density]
+PRINT_START BED_TEMP=[hot_plate_temp_initial_layer] EXTRUDER_TEMP=[nozzle_temperature_initial_layer] AREA_START={first_layer_print_min[0]},{first_layer_print_min[1]} AREA_END={first_layer_print_max[0]},{first_layer_print_max[1]} BED_MESH=adaptive BED_HEAT_SOAK_MINUTES=0
+```
+
+- To change the duration of the build-plate heat-soak change the 'BED_HEAT_SOAK_MINUTES' value from '0' to the desired delay (in minutes).
 
 ---
 
