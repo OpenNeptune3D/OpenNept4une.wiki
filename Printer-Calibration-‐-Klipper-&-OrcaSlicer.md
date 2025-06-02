@@ -130,9 +130,7 @@ Once you have found your ideal values, you can re-enable `firmware retraction` i
 
 ## Setting Z-Hop in the Slicer
 
-Depending on the infill you are using and if using tree supports it may be necessary to enable Z-Hop in the slicer. This will prevent small parts from being knocked off the PEI or tree supports from becoming dislodged.  
-
-The zhop setting in OrcaSlicer is found under `Printer Settings` > `(Enable Advanced toggle)` > `Extruder` > `Z hop when retracting`.  
+By default, Z-Hop is set at 0.3mm. The zhop setting in OrcaSlicer is found under `Printer Settings` > `(Enable Advanced toggle)` > `Extruder` > `Z hop when retracting`.  
 
 A value of `0.3mm - 0.6mm` should be sufficient.
 
