@@ -137,7 +137,7 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
 ### Update **OpenNept4une Installer** & printer.cfg
 - Copy and paste the following command into the terminal
   ``` 
-  cd ~/OpenNept4une/ && git remote set-url origin https://github.com/OpenNeptune3D/OpenNept4une.git && git fetch --all && git reset --hard origin/main && git clean -fd
+  rm -rf ~/OpenNept4une && git clone https://github.com/OpenNeptune3D/OpenNept4une.git ~/OpenNept4une
   ```  
   Followed by  
   ```
