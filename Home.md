@@ -171,6 +171,7 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
 - The virtual MCU rpi firmware will now be generated and flashed automatically
 - After the auto reboot completes enter `fluidd`, then Shutdown the host (top right `...`>`Host`>`Shutdown`)
 - (`Wait ~20s`) It is now safe to power off the printer at the power/mains switch
+- **Note:** Disconnect any additional devices attached via front panel USB eg. Webcam, CoPrint ECM/KCM/Chroma head otherwise they may cause the firmware upgrade to fail and still renaming oneof the '.bin' file extensions to '.cur'.
 - Insert the `microSD` card once the printer is fully powered down
 - Power on the printer, then check the MCU versions in Fluidd's system tab (`v0.12.x`).
 - You can now `remove` the `microSD` from the printer
