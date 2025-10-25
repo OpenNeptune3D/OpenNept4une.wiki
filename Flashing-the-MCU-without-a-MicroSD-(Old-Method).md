@@ -48,7 +48,11 @@ sudo service klipper stop
 ```bash
 stm32flash -w ~/printer_data/config/Firmware/X_4.bin -v /dev/ttyS0
 ```
+or
 
+```bash
+stm32flash -w ~/printer_data/config/Firmware/X_4.bin -v -S 0x08008000 -g 0x08000000 /dev/ttyS0
+```
 12. Firmware should now be updated.
 
 ## Troubleshooting  
