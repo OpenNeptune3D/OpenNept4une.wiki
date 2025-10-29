@@ -127,12 +127,19 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
   ```
 
 ### Update pre-loaded plugins
-- Execute the **Kiauh script** (you may have to run the command again after it updates itself):  
+- Update all **system packages**:  
+  ```
+  sudo apt update && sudo apt upgrade -y
+  ```
+- Execute the **Kiauh script**:  
   ```
   ~/kiauh/kiauh.sh
   ```
-- Select menu `Option 2`, update all programs. It will take a while to check for updates on the first boot. 
-- Type (`a`) for `[Update all]` when prompted by `####### Perform action:`, then exit kiauh once complete.
+  Accept any updates. **Note**: you may have to run the above command again after it updates itself
+- In kiauh select menu `Option 2`, update all programs. It will take a while to check for updates on the first boot. 
+- Type (`a`) for `[Update all]` when prompted by `####### Perform action:`, 
+- Once completed, return to kiauh's main menu, select `E) [Extensions]` > `3) Mobileraker` > `2) Update`  
+- Exit kiauh once complete.
 
 ### Update **OpenNept4une Installer** & printer.cfg
 - Copy and paste the following command into the terminal
