@@ -143,10 +143,6 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
 
 ### Update **OpenNept4une Installer** & printer.cfg
 - Copy and paste the following command into the terminal
-  ``` 
-  rm -rf ~/OpenNept4une && git clone https://github.com/OpenNeptune3D/OpenNept4une.git ~/OpenNept4une
-  ```  
-  Followed by  
   ```
   ~/OpenNept4une/OpenNept4une.sh
   ```
@@ -188,20 +184,6 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
 
 ## Post-Installation Setup
 
-### Install Touchscreen Display Service:
-
-- run the command 
-  ```
-   opennept4une
-   ```
-- Select `5) Install/Update Touch-Screen Service (BETA)`
-- Press `y` at the first prompt
-- Check on your touchscreen itself, in Settings > About Machine > UI Version for the version number
-- Ensure your touch-screen is on the latest Elegoo firmware, ideally ≥ `UI v1.2.14`(if not see instructions below)
-- Reboot your printer with; 
-  ```   
-  sudo reboot
-  ```
 **Updating touchscreen UI version (if version < `UI v1.2.14`)** 
 - [***Download Here***](https://github.com/OpenNeptune3D/display_connector/raw/dev/dev-resources/UI_1.2.14_240705.tft)
 - Place the downloaded file on a fat32 formatted microSD
