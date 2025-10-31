@@ -257,7 +257,7 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
 - Download & install the latest Official Release [**OrcaSlicer**](https://github.com/SoftFever/OrcaSlicer/releases/latest)  
 - Configure your `Printer Model` in OrcaSlicer with a `0.4mm nozzle` and only tick following two filament profiles `Generic PLA` + `Generic PETG`
 - `Check` / Confirm Bambu Network Engine install  
-- Download the latest [**OrcaSlicer Profiles**](https://github.com/OpenNeptune3D/OpenNept4une/tree/main/orca-profiles) (ensure you click the icon for `raw` file download) 
+- Download the latest [**OrcaSlicer Profiles**](https://openneptune3d.github.io/slicer-generator/)
 - In OrcaSlicer click [`File` > `Import` > `Import Configs`...]  
 - Within each of the three dropdown menus on the left for `Printer`, `Filament` & `Process` select the relevant `OpenNept4une` **User preset** (note not to select PETG unless required)
 - Click the `WiFi symbol` to the right of the `Printer` preset dropdown, and enter your printer's IP to enable network .gcode upload.
