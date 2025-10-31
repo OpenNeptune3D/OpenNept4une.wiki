@@ -227,10 +227,9 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
 - Then `3) Resize Active Armbian Partition - for eMMC > 8GB`
 
 ### Using Mainsail:
-- `fluidd` is the default web interface for this project, accessible at http://your_printer_ip/
+- `fluidd` is the default web interface for this project, accessible at `http://your_printer_ip/`
 - That being said, `mainsail` comes pre-installed
-- Mainsail access via [http://my.mainsail.xyz/](http://my.mainsail.xyz/)
-- Enter your printer `IP address` (or hostname) in the `Hostname` field
+- Mainsail access via `http://your_printer_ip:81`
 
 ### Update remaining 3rd Party Modules:
 - [Update Guide](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Keeping-your-Printer-Updated)
