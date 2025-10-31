@@ -34,15 +34,11 @@
 ## Flashing OpenNept4une
 
 ### Download and Preparation:
-Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/OpenNept4une/releases/) that matches your printer's specifications. Select the correct file based on your printer model and mainboard version:
+Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/OpenNept4une/releases/) that matches your printer's model. Select the correct file based on your printer model:
 
 #### - Neptune 4 or Neptune 4 Pro
 
-  - If you have mainboard V1.0:   
-    `Neptune4+Pro-v0.1.*-ZNP-K1-V1.0.img.xz`
-
-  - If you have mainboard V1.1:    
-    `Neptune4+Pro-v0.1.*-ZNP-K1-V1.1.img.xz`  
+  - `Neptune4+Pro-v0.1.*-ZNP-K1-V1.x.img.xz`
 
 #### - Neptune 4 Plus or Neptune 4 Max    
 
@@ -51,7 +47,9 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
 ### Flash the image to the eMMC:  
 
 **- Linux:**  
-  - Use [**balenaEtcher**](https://etcher.balena.io/) or **dd** with;
+  - Use [**balenaEtcher**](https://etcher.balena.io/) 
+
+  - Or alternativley with **dd** & **xz** using the command below;
   ```
   xz -dc -T0 file.img.xz | sudo dd of=/dev/sdX bs=4M conv=fsync status=progress
   ```
@@ -59,16 +57,18 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
 **- MacOS:**  
   - Use [**balenaEtcher**](https://etcher.balena.io/)  
 
-**- Windows:**  
-  - Use [**7z**](https://www.7-zip.org/download.html) to extract then [**Rufus**](https://github.com/pbatard/rufus/releases/) to flash   
+**- Windows:** 
+  - Use [**balenaEtcher**](https://etcher.balena.io/) 
+  - Or use [**7z**](https://www.7-zip.org/download.html) to extract then [**Rufus**](https://github.com/pbatard/rufus/releases/) to flash   
 
 **Note** If the eMMC is not detected, ensure the chip is the correct way round in the adapter.
 
 ### Installation:
 - Reinsert the eMMC into the mainboard.
-- If your printer now features an externally accessible microSD slot, reattach the access panel to the printer (Important for cooling).
+- Ensure your printer now features an externally accessible microSD slot [**Hidden microSD Access**](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Hidden-microSD-Slot-Access)
+- **Important** re-attach the access panel to the printer (Crucial for cooling the mainboard SoC).
 - Power on the printer 
-- **NOTE**: Your touchscreen will continue to hang on loading, **this is normal** please continue with the installation.
+- **NOTE**: Your touchscreen will typically not function at this stage, **this is normal** please continue with the installation.
 - Access your printer's terminal console (via SSH or Serial)
 
 #### - SSH (Requires Ethernet Connection to a router/network switch);
@@ -83,19 +83,25 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
 
 #### - Serial (If ethernet access isn't available);
 
-1) Connect your computer to the printer's USB-C port (`1500000 Baud` Serial terminal).   
+1) Connect your computer to the printer's USB-C port (`1500000 Baud` Serial terminal)  
+   **Note** May require you to use a `USB-A` port on your PC with a `USB-A to USB-C` cable.   
   a. `Windows` users can use [**PuTTY**](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html). Here is a useful quick connection [**Guide**](https://pbxbook.com/voip/sputty.html).  
-  b. `Linux` users can use `screen` for terminal access (linux commands below).   
+  b. `Linux` users can use `picocom` for terminal access.  
+     - Install picocom with the following command.
+     ```
+     sudo apt update && sudo apt install picocom -y
+     ```  
+     - Find the relevant ttyACM / ttyUSB device.  
      ```
      lsusb
      ```
-     Find the relevant ttyACM / ttyUSB device then paste yours into the command below.  
+     - Once you have identified the printer's serial device (usually `ttyUSB0`)
      ```
-     screen /dev/tty* 1500000
+     picocom -b 1500000 /dev/ttyUSB0
      ```
-     To exit screen, press `Ctrl + A` followed by `K`, then confirm with `Y`.  
-
-2) Once connected login using: User: `mks`. Password: `makerbase`. 
+2) When you see `Terminal ready` or a login prompt, type `mks`, Enter, then type `makerbase` (username/password).
+     **Tip** to exit picocom, press `Ctrl + A` followed by `Ctrl + X`.  
+ 
 
 ### Configure WiFi: 
 - To configure WiFi run the following command.
@@ -120,8 +126,8 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
   ```
   sudo armbian-config
   ``` 
-- Navigate to `Personal` > `Timezone` to set your zone.
-- Exit the menu then reboot your printer with; 
+- Navigate to `Localisation` > `Change Global Timezone` to set your zone.
+- Exit the menu, then reboot your printer with; 
   ```   
   sudo reboot
   ```
@@ -138,7 +144,7 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
   Accept any updates. **Note**: you may have to run the above command again after it updates itself
 - In kiauh select menu `Option 2`, update all programs. It will take a while to check for updates on the first boot. 
 - Type (`a`) for `[Update all]` when prompted by `####### Perform action:`, 
-- Once completed, return to kiauh's main menu, select `E) [Extensions]` > `3) Mobileraker` > `2) Update`  
+- Ignore any red errors relating to `Held packages` as this is intentional. 
 - Exit kiauh once complete.
 
 ### Update **OpenNept4une Installer** & printer.cfg
@@ -148,6 +154,7 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
   ```
 - Select `Option (1)` (Install/Update OpenNept4une `printer.cfg`)  
   **The first run will ask you to select your printer model** it then installs the relevant `printer.cfg`  
+**Note** for **N4 and N4Pro** users **ONLY**, determine your [**Stepper & PCB Version**](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Stepper-Motor-Versions-(N4--&-N4-Pro))
 - Select `Option (2)` (Install/Update KAMP/Moonraker/fluiddGUI confs) then select `Option 1) All`
 - Quit `opennept4une` and run;
   ```
@@ -172,11 +179,11 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
 - Continue with the script (`y`)
 - If you don't have a `pico/MellowFly` USB accelerometer, enter `s` to Skip when prompted, otherwise connect the device in [`bootsel`](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Mellow-Fly%E2%80%90ADXL345-USB-Accelerometer) mode
 - The virtual MCU rpi firmware will now be generated and flashed automatically
-- After the auto reboot completes enter `fluidd`, then Shutdown the host (top right `...`>`Host`>`Shutdown`)
+- After the auto reboot completes, enter `fluidd`, then shut down the host (top right `...`>`Host`>`Shutdown`)
 - (`Wait ~20s`) It is now safe to power off the printer at the power/mains switch
-- **Note:** Disconnect any additional devices attached via front panel USB eg. Webcam, CoPrint ECM/KCM/Chroma head otherwise they may cause the firmware upgrade to fail and still renaming oneof the '.bin' file extensions to '.cur'.
-- Insert the `microSD` card once the printer is fully powered down
-- Power on the printer, then check the MCU versions in Fluidd's system tab (`v0.12.x`).
+- **Note:** Disconnect any additional devices attached via front panel USB eg. Webcam, CoPrint ECM/KCM/Chroma head. Otherwise, they may cause the firmware upgrade to fail, whilst still renaming one of the '.bin' file extensions to '.cur'.
+- Insert the `microSD` card once the printer is fully powered down **Note** microSD cards' pins face upwards.
+- Power on the printer, then check the MCU versions in Fluidd's system tab (`v0.13.x`).
 - You can now `remove` the `microSD` from the printer
 - **Note:** One of the `.bin` files on the microSD will be renamed to `.CUR` if the update was successful.
 
@@ -184,12 +191,12 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
 
 ## Post-Installation Setup
 
-**Updating touchscreen UI version (if version < `UI v1.2.14`)** 
+**Updating touchscreen UI version (if screen firmware version < `UI v1.2.14`)** 
 - [***Download Here***](https://github.com/OpenNeptune3D/display_connector/raw/dev/dev-resources/UI_1.2.14_240705.tft)
-- Place the downloaded file on a fat32 formatted microSD
+- Place the downloaded file on a FAT32-formatted microSD
 - Safely shutdown & power-off your printer
-- Remove the 4 screws from the back of the touchscreen
-- Insert the microSD into the touchscreens internal microSD slot
+- Remove the 4 screws from the back of the touchscreen unit
+- Insert the microSD into the touchscreen's internal microSD slot
 - Power on your 3D printer & the touchscreen should display the upgrade process
 - Once complete, remove the microSD from the touchscreen & restart the printer
 
@@ -199,8 +206,9 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
   opennept4une
   ``` 
 - Select `7) * Advanced Options Menu *`
-- Then `2) Webcam Auto-Config (mjpg-streamer)`
-- In fluidd navigate to `Settings > Camera > USB` and enter the below configuration with your *OWN* printer's IP address in the URLs (before `:8080`)
+- Then `2) Webcam Auto-Config (mjpg-streamer)`  
+  Configure as desired and take note of URL's generated at the end of setup.
+- In fluidd navigate to `Settings > Camera > USB` .Paste the URLs generated in the previous step into the relevant fields. 
 <img width="480" alt="Screenshot 2024-08-27 at 16 41 59" src="https://github.com/user-attachments/assets/28167f3d-7fcc-4505-8f1d-71db059c34a4">
 
 
