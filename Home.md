@@ -189,6 +189,15 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
 
 ---
 
+## Updating 3rd-party modules
+ 1. Enter `fluidd`'s `Settings` tab (the `COG` in the left toolbar)
+ 2. Click the option `Software Updates`
+ 3. Click `Check for Updates` (may take some time)
+ 4. Once checked click `Update All`
+- Note: fluidd may incorrectly report outstanding `OS Packages`
+
+---
+
 ## Post-Installation Setup
 
 **Updating touchscreen UI version (if screen firmware version < `UI v1.2.14`)** 
