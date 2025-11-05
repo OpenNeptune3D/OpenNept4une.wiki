@@ -34,7 +34,7 @@
 ## Flashing OpenNept4une
 
 ### Download and Preparation:
-Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/OpenNept4une/releases/) that matches your printer's model. Select the correct file based on your printer model:
+Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/OpenNept4une/releases/tag/v0.1.5) that matches your printer's model. Select the correct file based on your printer model:
 
 #### - Neptune 4 or Neptune 4 Pro
 
