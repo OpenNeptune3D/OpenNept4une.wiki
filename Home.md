@@ -99,6 +99,10 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
      ```
      picocom -b 1500000 /dev/ttyUSB0
      ```
+     OR
+     ```
+     picocom -b 115200 /dev/ttyUSB0
+     ```
 2) When you see `Terminal ready` or a login prompt, type `mks`, Enter, then type `makerbase` (username/password).
      **Tip** to exit picocom, press `Ctrl + A` followed by `Ctrl + X`.  
  
