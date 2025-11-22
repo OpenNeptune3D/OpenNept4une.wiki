@@ -162,17 +162,21 @@ You'll need to comment out the line above when tuning pressure advance, don't fo
 - Refer to the [Klipper documentation on Pressure Advance](https://www.klipper3d.org/Pressure_Advance.html) for a comprehensive tuning guide.    
 ---
 
+---
+
 ## Input Shaping:
 
 Input shaping is a technique used to mitigate printer vibrations and resonance, resulting in smoother surfaces and faster print speeds.
 
-- The system is pre-configured for `SPI ADXL345` & `Mellow Fly-ADXL345` accelerometers.  
-- If you have a `Neptune 4 Plus or Max` you can simply run the following to calibrate the input shaper;
-  ```
-  SHAPER_CALIBRATE
-  ```
+- The system is pre-configured for `SPI ADXL345` & `Mellow Fly-ADXL345` accelerometers.
+- Locate the `SPI Accelerometer Config` section near the bottom of your `printer.cfg`.
+- Un-comment each line (remove the # characters) in the whole section to enable resonance testing.
+- If you have a `Neptune 4 Plus or Max`, you can simply run the following to calibrate the input shaper:
+    ```bash
+    SHAPER_CALIBRATE
+    ```
 - If you have a USB Mellow Fly-ADXL345, please check [**Here**](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Mellow-Fly%E2%80%90ADXL345-USB-Accelerometer).
-- For a detailed walkthrough, consult the [Klipper Docs on Input Shaper Auto Calibration](https://www.klipper3d.org/Measuring_Resonances.html#input-shaper-auto-calibration) / [Klipper Docs on Measuring Resonance](https://www.klipper3d.org/Measuring_Resonances.html#measuring-the-resonances_1)  
+- For a detailed walkthrough, consult the [Klipper Docs on Input Shaper Auto Calibration](https://www.klipper3d.org/Measuring_Resonances.html#input-shaper-auto-calibration) / [Klipper Docs on Measuring Resonance](https://www.klipper3d.org/Measuring_Resonances.html#measuring-the-resonances_1)
 
 ---
 
