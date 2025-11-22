@@ -136,21 +136,6 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
   sudo reboot
   ```
 
-### Update pre-loaded plugins
-- Update all **system packages**:  
-  ```
-  sudo apt update && sudo apt upgrade -y
-  ```
-- Execute the **Kiauh script**:  
-  ```
-  ~/kiauh/kiauh.sh
-  ```
-  Accept any updates. **Note**: you may have to run the above command again after it updates itself
-- In kiauh select menu `Option 2`, update all programs. It will take a while to check for updates on the first boot. 
-- Type (`a`) for `[Update all]` when prompted by `####### Perform action:`, 
-- Ignore any red errors relating to `Held packages` as this is intentional. 
-- Exit kiauh once complete.
-
 ### Update **OpenNept4une Installer** & printer.cfg
 - Copy and paste the following command into the terminal
   ```
@@ -197,21 +182,12 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
  1. Enter `fluidd`'s `Settings` tab (the `COG` in the left toolbar)
  2. Click the option `Software Updates`
  3. Click `Check for Updates` (may take some time)
- 4. Once checked click `Update All`
+ 4. Once checked, click `Update All`
 - Note: fluidd may incorrectly report outstanding `OS Packages`
 
 ---
 
 ## Post-Installation Setup
-
-**Updating touchscreen UI version (if screen firmware version < `UI v1.2.14`)** 
-- [***Download Here***](https://github.com/OpenNeptune3D/display_connector/raw/dev/dev-resources/UI_1.2.14_240705.tft)
-- Place the downloaded file on a FAT32-formatted microSD
-- Safely shutdown & power-off your printer
-- Remove the 4 screws from the back of the touchscreen unit
-- Insert the microSD into the touchscreen's internal microSD slot
-- Power on your 3D printer & the touchscreen should display the upgrade process
-- Once complete, remove the microSD from the touchscreen & restart the printer
 
 ### Webcam Configuration:
 - If you have a USB webcam connected, auto-configure with the following:  
@@ -226,7 +202,7 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
 
 
 - Note: fluidd might need to be refreshed in the browser
-- For making any manual webcam configuration changes use;
+- For making any manual webcam configuration changes, use;
   ```
   sudo nano /etc/systemd/system/mjpg-streamer.service
   ```
@@ -270,7 +246,7 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
 - Configure your `Printer Model` in OrcaSlicer with a `0.4mm nozzle` and only tick following two filament profiles `Generic PLA` + `Generic PETG`
 - `Check` / Confirm Bambu Network Engine install  
 - Download the latest [**OrcaSlicer Profiles**](https://openneptune3d.github.io/slicer-generator/)
-- In OrcaSlicer click [`File` > `Import` > `Import Configs`...]  
+- In OrcaSlicer, click [`File` > `Import` > `Import Configs`...]  
 - Within each of the three dropdown menus on the left for `Printer`, `Filament` & `Process` select the relevant `OpenNept4une` **User preset** (note not to select PETG unless required)
 - Click the `WiFi symbol` to the right of the `Printer` preset dropdown, and enter your printer's IP to enable network .gcode upload.
 - Your printer's `fluidd` interface will now be accessible via OrcaSlicer `Device` tab.
