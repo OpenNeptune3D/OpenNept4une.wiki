@@ -220,9 +220,6 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
 - That being said, `mainsail` comes pre-installed
 - Mainsail access via `http://your_printer_ip:81`
 
-### Update remaining 3rd Party Modules:
-- [Update Guide](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Keeping-your-Printer-Updated)
-
 ### LED Configuration (*for some **`v1.1` N4 or N4Pro** users **ONLY**):
 - *If your `v1.1` N4 / N4Pro LED control via `fluidd` is working, **SKIP** this section.  
 - Otherwise, if you are having issues controlling LEDs on your `v1.1` N4 / N4Pro.  
