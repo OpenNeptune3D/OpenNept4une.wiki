@@ -26,6 +26,8 @@
 
   Gently loosen the screws to reduce the compression, however, be cautious not to loosen them too much to avoid making the bed unstable. Using silicone spacers allows for a slightly looser bed-screw than with springs. Once you've adjusted the screws, proceed with the rest of this calibration guide.
 
+- **Make sure your magnetic build plate is placed correctly on the bed before making any machine moves. This prevents the nozzle from hitting your exposed heated bed.**
+
 ## Level Tuning Macros:
 
 Below are pre-configured macros buttons in Fluidd for bed tuning and levelling.  
