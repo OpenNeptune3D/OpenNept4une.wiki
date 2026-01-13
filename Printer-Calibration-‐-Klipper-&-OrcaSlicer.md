@@ -173,7 +173,7 @@ Input shaping is a technique used to mitigate printer vibrations and resonance, 
 - The system is pre-configured for `SPI ADXL345` & `Mellow Fly-ADXL345` accelerometers.
 - Locate the `SPI Accelerometer Config` section near the bottom of your `printer.cfg`.
 - Un-comment each line (remove the # characters) in the whole section to enable resonance testing.
-- If you have a `Neptune 4 Plus or Max`, you should uncomment every line in `SPI Accelerometer Config` section in your printer.cfg, after that you can simply run the following to calibrate the input shaper:
+- If you have a `Neptune 4 Plus or Max`, you can simply run the following to calibrate the input shaper:
     ```bash
     SHAPER_CALIBRATE
     ```
