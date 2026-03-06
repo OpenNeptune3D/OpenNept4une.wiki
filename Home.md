@@ -36,7 +36,7 @@
 ### Download and Preparation:
 
 Currently supported boards: `ZNP-K1-V1.0`, `ZNP-K1-V1.1`, `ZNP-K1-V2.0`.  
-Newer versions (`ZNP-K1-2.2`, `ZNP-K1-2.3`, etc.) with the newer USB print head. The project needs more community help/data before we can add full support.
+Newer unsupported versions (`ZNP-K1-2.2`, `ZNP-K1-2.3`, etc.) / any with USB print heads. The project needs more community help/data before we can add full support.
 
 [Mainboard Versions →](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Mainboard-Versions)
 
