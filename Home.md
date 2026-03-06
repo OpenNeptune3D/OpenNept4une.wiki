@@ -35,9 +35,10 @@
 
 ### Download and Preparation:
 
-Currently supports boards `ZNP-K1-V1.0` / `V1.1` & `V2.0` (need more community information to support board versions higher than `V2.0` such as `ZNP-K1-2.3`)
-Please see https://github.com/OpenNeptune3D/OpenNept4une/wiki/Mainboard-Versions
+Currently supported boards: `ZNP-K1-V1.0`, `ZNP-K1-V1.1`, `ZNP-K1-V2.0`.  
+Newer versions (`ZNP-K1-2.2`, `ZNP-K1-2.3`, etc.) with the newer USB print head. The project needs more community help/data before we can add full support.
 
+[Mainboard Versions →](https://github.com/OpenNeptune3D/OpenNept4une/wiki/Mainboard-Versions)
 
 Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/OpenNept4une/releases/) that matches your printer's model. Select the correct file based on your printer model:
 
