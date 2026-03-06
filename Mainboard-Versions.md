@@ -19,6 +19,8 @@ Next to the Ethernet port is an unpopulated spot for an additional USB port that
 
 [![301809159-3764d1cb-a38b-47f7-acee-de9e9c0eae2b](https://github.com/OpenNeptune3D/OpenNept4une/assets/11593618/fc112bc1-4614-4f27-840f-33372c5911de)](https://github.com/OpenNeptune3D/OpenNept4une/assets/11593618/fc112bc1-4614-4f27-840f-33372c5911de)
 
+![alt](https://raw.githubusercontent.com/OpenNeptune3D/OpenNept4une/refs/heads/main/pictures/ZNP_K1_V1.1_PIN.png)
+
 ### ADXL Port
 This board has headers for an ADXL sensor in the lower left corner next to the screen connector. It is labeled `ADXL345`
 
