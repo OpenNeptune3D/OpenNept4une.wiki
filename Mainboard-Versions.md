@@ -30,4 +30,4 @@ This board has headers for an ADXL sensor in the lower left corner next to the s
 
 [![301809172-7906a7af-3331-43d1-bfda-a4c58e29d873](https://github.com/OpenNeptune3D/OpenNept4une/assets/11593618/f61d434f-2fef-40ea-a3e3-f136e7b723b8)](https://github.com/OpenNeptune3D/OpenNept4une/assets/11593618/f61d434f-2fef-40ea-a3e3-f136e7b723b8)
 
-
+![alt](https://raw.githubusercontent.com/OpenNeptune3D/OpenNept4une/refs/heads/dev/pictures/ZNP_K1%20V2.0_001_PIN.png)
