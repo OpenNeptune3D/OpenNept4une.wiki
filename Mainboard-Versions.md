@@ -29,3 +29,5 @@ This board has headers for an ADXL sensor in the lower left corner next to the s
 **Identifiable by:** The Mainboard has `ZNP K1 v2.0` printed on the silkscreen.
 
 [![301809172-7906a7af-3331-43d1-bfda-a4c58e29d873](https://github.com/OpenNeptune3D/OpenNept4une/assets/11593618/f61d434f-2fef-40ea-a3e3-f136e7b723b8)](https://github.com/OpenNeptune3D/OpenNept4une/assets/11593618/f61d434f-2fef-40ea-a3e3-f136e7b723b8)
+
+<img width="1696" height="1204" alt="29331" src="https://github.com/user-attachments/assets/9abb5e73-18f2-487d-ae1d-2e4abc174360" />
