@@ -34,6 +34,11 @@
 ## Flashing OpenNept4une
 
 ### Download and Preparation:
+
+Currently supports boards `ZNP-K1-V1.0` / `V1.1` & `V2.0` (need more community information to support board versions higher than `V2.0` such as `ZNP-K1-2.3`)
+Please see https://github.com/OpenNeptune3D/OpenNept4une/wiki/Mainboard-Versions
+
+
 Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/OpenNept4une/releases/) that matches your printer's model. Select the correct file based on your printer model:
 
 #### - Neptune 4 or Neptune 4 Pro
@@ -188,6 +193,31 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
 ---
 
 ## Post-Installation Setup
+
+### Update Touchscreen Display Service:
+
+- run the command 
+  ```
+   opennept4une
+   ```
+- Select `5) Install/Update Touch-Screen Service (BETA)`
+- Press `y` at the first prompt
+- wait till setup completes
+- Check on your touchscreen itself, in Settings > About Machine > UI Version for the version number
+- Ensure your touch-screen is on the latest Elegoo firmware, ideally ≥ `UI v1.2.14`(if not see instructions below)
+- Reboot your printer with; 
+  ```   
+  sudo reboot
+  ```
+**Updating touchscreen UI version (if version < `UI v1.2.14`)** 
+- [***Download Here***](https://github.com/OpenNeptune3D/display_connector/raw/dev/dev-resources/UI_1.2.14_240705.tft)
+- Place the downloaded file on a fat32 formatted microSD
+- Safely shutdown & power-off your printer
+- Remove the 4 screws from the back of the touchscreen
+- Insert the microSD into the touchscreens internal microSD slot
+- Power on your 3D printer & the touchscreen should display the upgrade process
+- Once complete, remove the microSD from the touchscreen & restart the printer
+
 
 ### Webcam Configuration:
 - If you have a USB webcam connected, auto-configure with the following:  
