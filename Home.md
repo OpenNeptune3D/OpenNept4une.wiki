@@ -64,7 +64,7 @@ Download the latest [**OpenNept4une Image**](https://github.com/OpenNeptune3D/Op
   - Use [**balenaEtcher**](https://etcher.balena.io/)  
 
 **- Windows:** 
-  - Use [**balenaEtcher**](https://etcher.balena.io/) 
+  - Use [**balenaEtcher**](https://etcher.balena.io/) [if balenaEtcher dies unexpectedly at end of validation, extract the .xz downloaded file to .img, maybe just extract right away to not waste time]
   - Or use [**7z**](https://www.7-zip.org/download.html) to extract then [**Rufus**](https://github.com/pbatard/rufus/releases/) to flash   
 
 **Note** If the eMMC is not detected, ensure the chip is the correct way round in the adapter.
