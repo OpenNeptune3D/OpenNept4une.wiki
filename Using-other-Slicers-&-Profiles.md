@@ -66,7 +66,7 @@ PRINT_START BED_TEMP={material_bed_temperature_layer_0} EXTRUDER_TEMP={material_
 Within the Filament profile `Advanced` tab, enter the following within `Filament Start G-code`
 ```
 ; filament start gcode
-SET_RETRACTION RETRACT_LENGTH=[filament_retraction_length] RETRACT_SPEED=[filament_retraction_speed] UNRETRACT_EXTRA_LENGTH=[retract_restart_extra] UNRETRACT_SPEED=[filament_deretraction_speed]
+SET_RETRACTION RETRACT_LENGTH={filament_retraction_length} RETRACT_SPEED={filament_retraction_speed} UNRETRACT_EXTRA_LENGTH={retract_restart_extra} UNRETRACT_SPEED={filament_deretraction_speed}
 SET_PRESSURE_ADVANCE ADVANCE=0.02725 SMOOTH_TIME=0.02
 ```
 
